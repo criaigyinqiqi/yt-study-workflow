@@ -1,0 +1,22 @@
+# 每日精选早报 RSS 源配置（非 YouTube，按 [分类] 分组，支持 # 注释）
+# 格式：来源名称 | RSS 地址（也可直接写 RSS 地址）
+# 以后想补充新领域（如财经、汽车等），直接新增一个 [分类名] 即可
+
+[AI 与前沿科技]
+The Verge AI | https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+TechCrunch AI | https://techcrunch.com/category/artificial-intelligence/feed/
+少数派 | https://sspai.com/feed
+
+[影视制作与器材新品]
+CineD | https://www.cined.com/feed/
+Newsshooter | https://www.newsshooter.com/feed/
+PetaPixel | https://petapixel.com/feed/
+
+[曼联与足球]
+BBC Sport 曼联 | https://feeds.bbci.co.uk/sport/football/teams/manchester-united/rss.xml
+曼彻斯特晚报 | https://www.manchestereveningnews.co.uk/all-about/manchester-united-fc?service=rss
+
+[吉他与音乐]
+Guitar World | https://www.guitarworld.com/feeds/all
+Premier Guitar | https://www.premierguitar.com/feeds/feed.rss
+Guitar.com | https://guitar.com/feed/
