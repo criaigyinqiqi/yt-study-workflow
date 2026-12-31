@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-31",
+  "photos": [
+    {
+      "kind": "photo",
+      "source": "Boooooom",
+      "orig_title": "Fav Photos Found in 2026: 40 Photos by 40 Photographers",
+      "url": "https://www.booooooom.com/2026/12/24/fav-photos-found-in-2026-40-photos-by-40-photographers/",
+      "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/12/2026_ayearinphoto.jpg",
+      "title": "四十位摄影师的年度视觉切片",
+      "style_tags": [
+        "多元纪实",
+        "胶片质感",
+        "日常诗意"
+      ],
+      "mood_palette": "整体呈现克制而温润的胶片色调，低饱和中带有微妙的冷暖偏移，情绪内敛而富有呼吸感。",
+      "composition_and_light": "构图跨越街头抓拍、环境人像与静物，大量运用前景遮挡与负空间制造纵深；光线多为自然散射光或窗侧硬光，明暗反差控制在中低对比，保留暗部细节，强调现场光的真实质感。",
+      "color_and_rhythm": "色彩策略偏向低饱和与胶片模拟，颗粒感细腻，微反差保留皮肤与材质的纹理；部分作品采用冷调阴影与暖调高光的分离，节奏上以静态凝视为主，偶有动态模糊带来时间流动感。",
+      "takeaway": "下次街拍时，尝试用前景遮挡物（如玻璃反光、门框）构建画中画，并保留现场光的不完美阴影。"
+    },
+    {
+      "kind": "photo",
+      "source": "Colossal",
+      "orig_title": "Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air and Color",
+      "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
+      "image_url": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/pinaffo-6.gif",
+      "title": "教堂中的空气与色彩传输装置",
+      "style_tags": [
+        "动态装置",
+        "空间光影",
+        "色彩韵律"
+      ],
+      "mood_palette": "高饱和的双色丝绸在教堂冷灰空间中舞动，形成冷暖对比与神圣的仪式感，色调纯净而富有张力。",
+      "composition_and_light": "广角机位强调教堂的纵深与穹顶高度，对称构图与重复的机械装置形成几何韵律；光线从高窗射入，硬光切割空间，丝绸的半透明材质在逆光下产生柔和的透射光，明暗反差强烈。",
+      "color_and_rhythm": "调色上突出丝绸的品红与青蓝双色，与教堂的灰白石材形成冷暖对比，饱和度控制在高位但不过溢；运镜以缓慢横移与固定镜头交替，捕捉丝绸摆动的节奏，剪辑节奏与机械运动的周期性同步，营造冥想氛围。",
+      "takeaway": "拍摄动态装置时，用逆光突出半透明材质的色彩透射，并以固定机位捕捉重复运动的韵律感。"
+    }
+  ],
+  "videos": [
+    {
+      "kind": "video",
+      "source": "Vimeo Staff Picks",
+      "orig_title": "Hidden In Pieces - A Yeah Yeah Yeahs concert film",
+      "url": "https://vimeo.com/channels/staffpicks/1170851093",
+      "image_url": "https://i.vimeocdn.com/video/2130148110-a9c900b31ae986e81024ca38eb8cdcdba829b89378ccf5b3f228fb3fb797e88f-d_960?region=us",
+      "title": "梦游剧场：Yeah Yeah Yeahs 的暗调演唱会影像",
+      "style_tags": [
+        "梦态叙事",
+        "低照度舞台",
+        "胶片颗粒"
+      ],
+      "mood_palette": "深靛蓝与钨丝暖橙交织，高光柔散，暗部保留呼吸感，整体如一场半醒的梦。",
+      "composition_and_light": "机位在舞台侧后方与观众席间游走，大量前景遮挡（乐手剪影、麦克风架）制造窥视感；主光来自顶逆光与侧逆光，硬光勾边、软光铺面，明暗反差控制在 4:1 以内，暗部不死黑，保留剧院木质结构的纹理。",
+      "color_and_rhythm": "调色以低饱和青蓝为基底，肤色与舞台灯保留暖橙，冷暖对比克制；颗粒细腻，微反差偏高，高光有轻微 halation。运镜以缓慢手持呼吸感为主，剪辑节奏跟随音乐段落起伏，长镜头与跳切交替，营造梦游般的失重感。",
+      "takeaway": "拍演出或人像时，用侧逆硬光勾边、前景遮挡制造窥视感，暗部保留 2 档细节，后期加轻微 halation。"
+    }
+  ]
+}

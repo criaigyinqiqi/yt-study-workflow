@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>🎨 每日审美画廊 · 2026-12-31</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131823;
+      --surface-2: #192030;
+      --ink: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #a78bfa;
+      --accent-soft: rgba(167, 139, 250, 0.14);
+      --border: rgba(148, 163, 184, 0.16);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+      background: radial-gradient(circle at top right, #1a1733 0%, var(--bg) 48%);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 22px 16px 72px;
+    }
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .nav-pills {
+      display: inline-flex;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 5px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .nav-pill {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      transition: all 0.18s ease;
+    }
+    .nav-pill.active {
+      background: var(--accent);
+      color: #0b0e14;
+    }
+    .nav-pill:hover:not(.active) { color: var(--ink); }
+    .date-label {
+      font-size: 13px;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+    .masthead {
+      margin-bottom: 28px;
+      padding: 26px 24px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, rgba(167, 139, 250, 0.14), rgba(56, 189, 248, 0.06));
+      border: 1px solid var(--border);
+    }
+    .masthead h1 {
+      font-size: clamp(24px, 4vw, 34px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .masthead p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .section-label {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 26px 0 14px;
+    }
+    .gallery-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      margin-bottom: 24px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+    }
+    .media-box {
+      position: relative;
+      display: block;
+      width: 100%;
+      background: #06080d;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .media-box img {
+      width: 100%;
+      max-height: 520px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+    .media-box:hover img { transform: scale(1.02); }
+    .zoom-hint, .play-pill {
+      position: absolute;
+      right: 14px;
+      bottom: 14px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(11, 14, 20, 0.75);
+      color: #fff;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .play-pill {
+      background: rgba(167, 139, 250, 0.92);
+      color: #0b0e14;
+      border: none;
+    }
+    .card-body { padding: 22px 24px 24px; }
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 12px;
+    }
+    .kind-badge { color: var(--accent); font-weight: 700; }
+    .source-tag { color: var(--muted); }
+    .work-title {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 4px;
+    }
+    .work-title a { color: var(--ink); text-decoration: none; }
+    .work-title a:hover { color: var(--accent); }
+    .orig-title { font-size: 12px; color: var(--muted); margin-bottom: 12px; }
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .style-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: #ddd6fe;
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .mood-line {
+      font-size: 14px;
+      color: #e2e8f0;
+      margin-bottom: 16px;
+    }
+    .analysis-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .analysis-block {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .analysis-block h4 {
+      font-size: 12px;
+      color: var(--accent);
+      margin-bottom: 6px;
+      letter-spacing: 0.04em;
+    }
+    .analysis-block p {
+      font-size: 13.5px;
+      color: #cbd5e1;
+      line-height: 1.72;
+    }
+    .takeaway-box {
+      background: linear-gradient(90deg, rgba(167, 139, 250, 0.14), rgba(56, 189, 248, 0.08));
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin-bottom: 14px;
+    }
+    .takeaway-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #ddd6fe;
+      margin-bottom: 4px;
+    }
+    .takeaway-box p { font-size: 14px; color: #f8fafc; }
+    .card-foot { display: flex; justify-content: flex-end; }
+    .ext-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .ext-link:hover { text-decoration: underline; }
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 7, 12, 0.94);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      z-index: 100;
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 84vh;
+      border-radius: 10px;
+      object-fit: contain;
+    }
+    .lightbox p {
+      margin-top: 12px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="top-nav">
+      <div class="nav-pills">
+        <a class="nav-pill" href="./index.html">❄️ 每日冰雪早报</a>
+        <a class="nav-pill active" href="./aesthetic.html">🎨 每日审美画廊</a>
+      </div>
+      <span class="date-label">2026-12-31</span>
+    </nav>
+
+    <header class="masthead">
+      <h1>🎨 今日审美灵感 · 少而精</h1>
+      <p>暗调画廊还原真实光影与色彩反差 · 每日精选 2 组摄影 + 1 部顶级短片，附摄影指导（DP）视角拉片拆解</p>
+    </header>
+
+    <div class="section-label">Photography · 精选摄影（2）</div>
+        <article class="gallery-card photo-card">
+          <div class="media-box photo-box" data-lightbox="https://cdn.booooooom.com/wp-content/uploads/2026/12/2026_ayearinphoto.jpg" data-caption="四十位摄影师的年度视觉切片"><img src="https://cdn.booooooom.com/wp-content/uploads/2026/12/2026_ayearinphoto.jpg" alt="四十位摄影师的年度视觉切片" loading="lazy" /><span class="zoom-hint">点击放大细看光影</span></div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="kind-badge">📷 今日精选摄影</span>
+              <span class="source-tag">Boooooom</span>
+            </div>
+            <h2 class="work-title"><a href="https://www.booooooom.com/2026/12/24/fav-photos-found-in-2026-40-photos-by-40-photographers/" target="_blank" rel="noopener noreferrer">四十位摄影师的年度视觉切片</a></h2>
+            <p class="orig-title">Fav Photos Found in 2026: 40 Photos by 40 Photographers</p>
+            <div class="tags-row"><span class="style-tag">多元纪实</span><span class="style-tag">胶片质感</span><span class="style-tag">日常诗意</span></div>
+            <p class="mood-line">✨ 整体呈现克制而温润的胶片色调，低饱和中带有微妙的冷暖偏移，情绪内敛而富有呼吸感。</p>
+
+            <div class="analysis-grid">
+              <div class="analysis-block">
+                <h4>构图与光影拆解</h4>
+                <p>构图跨越街头抓拍、环境人像与静物，大量运用前景遮挡与负空间制造纵深；光线多为自然散射光或窗侧硬光，明暗反差控制在中低对比，保留暗部细节，强调现场光的真实质感。</p>
+              </div>
+              <div class="analysis-block">
+                <h4>色彩策略与质感</h4>
+                <p>色彩策略偏向低饱和与胶片模拟，颗粒感细腻，微反差保留皮肤与材质的纹理；部分作品采用冷调阴影与暖调高光的分离，节奏上以静态凝视为主，偶有动态模糊带来时间流动感。</p>
+              </div>
+            </div>
+
+            <div class="takeaway-box">
+              <span class="takeaway-label">🎯 今日偷师点</span>
+              <p>下次街拍时，尝试用前景遮挡物（如玻璃反光、门框）构建画中画，并保留现场光的不完美阴影。</p>
+            </div>
+
+            <div class="card-foot">
+              <a class="ext-link" href="https://www.booooooom.com/2026/12/24/fav-photos-found-in-2026-40-photos-by-40-photographers/" target="_blank" rel="noopener noreferrer">前往原页欣赏完整作品 ↗</a>
+            </div>
+          </div>
+        </article>
+        
+        <article class="gallery-card photo-card">
+          <div class="media-box photo-box" data-lightbox="https://www.thisiscolossal.com/wp-content/uploads/2026/12/pinaffo-6.gif" data-caption="教堂中的空气与色彩传输装置"><img src="https://www.thisiscolossal.com/wp-content/uploads/2026/12/pinaffo-6.gif" alt="教堂中的空气与色彩传输装置" loading="lazy" /><span class="zoom-hint">点击放大细看光影</span></div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="kind-badge">📷 今日精选摄影</span>
+              <span class="source-tag">Colossal</span>
+            </div>
+            <h2 class="work-title"><a href="https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/" target="_blank" rel="noopener noreferrer">教堂中的空气与色彩传输装置</a></h2>
+            <p class="orig-title">Pinaffo &amp; Pluvinage Transform a Chapel into a Transmission Hub of Air and Color</p>
+            <div class="tags-row"><span class="style-tag">动态装置</span><span class="style-tag">空间光影</span><span class="style-tag">色彩韵律</span></div>
+            <p class="mood-line">✨ 高饱和的双色丝绸在教堂冷灰空间中舞动，形成冷暖对比与神圣的仪式感，色调纯净而富有张力。</p>
+
+            <div class="analysis-grid">
+              <div class="analysis-block">
+                <h4>构图与光影拆解</h4>
+                <p>广角机位强调教堂的纵深与穹顶高度，对称构图与重复的机械装置形成几何韵律；光线从高窗射入，硬光切割空间，丝绸的半透明材质在逆光下产生柔和的透射光，明暗反差强烈。</p>
+              </div>
+              <div class="analysis-block">
+                <h4>色彩策略与质感</h4>
+                <p>调色上突出丝绸的品红与青蓝双色，与教堂的灰白石材形成冷暖对比，饱和度控制在高位但不过溢；运镜以缓慢横移与固定镜头交替，捕捉丝绸摆动的节奏，剪辑节奏与机械运动的周期性同步，营造冥想氛围。</p>
+              </div>
+            </div>
+
+            <div class="takeaway-box">
+              <span class="takeaway-label">🎯 今日偷师点</span>
+              <p>拍摄动态装置时，用逆光突出半透明材质的色彩透射，并以固定机位捕捉重复运动的韵律感。</p>
+            </div>
+
+            <div class="card-foot">
+              <a class="ext-link" href="https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/" target="_blank" rel="noopener noreferrer">前往原页欣赏完整作品 ↗</a>
+            </div>
+          </div>
+        </article>
+        
+    <div class="section-label">Short Film · 精选美学短片（1）</div>
+        <article class="gallery-card video-card">
+          <a class="media-box video-box" href="https://vimeo.com/channels/staffpicks/1170851093" target="_blank" rel="noopener noreferrer"><img src="https://i.vimeocdn.com/video/2130148110-a9c900b31ae986e81024ca38eb8cdcdba829b89378ccf5b3f228fb3fb797e88f-d_960?region=us" alt="梦游剧场：Yeah Yeah Yeahs 的暗调演唱会影像" loading="lazy" /><span class="play-pill">▶ 观看原片</span></a>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="kind-badge">🎬 今日精选短片</span>
+              <span class="source-tag">Vimeo Staff Picks</span>
+            </div>
+            <h2 class="work-title"><a href="https://vimeo.com/channels/staffpicks/1170851093" target="_blank" rel="noopener noreferrer">梦游剧场：Yeah Yeah Yeahs 的暗调演唱会影像</a></h2>
+            <p class="orig-title">Hidden In Pieces - A Yeah Yeah Yeahs concert film</p>
+            <div class="tags-row"><span class="style-tag">梦态叙事</span><span class="style-tag">低照度舞台</span><span class="style-tag">胶片颗粒</span></div>
+            <p class="mood-line">✨ 深靛蓝与钨丝暖橙交织，高光柔散，暗部保留呼吸感，整体如一场半醒的梦。</p>
+
+            <div class="analysis-grid">
+              <div class="analysis-block">
+                <h4>构图与光影拆解</h4>
+                <p>机位在舞台侧后方与观众席间游走，大量前景遮挡（乐手剪影、麦克风架）制造窥视感；主光来自顶逆光与侧逆光，硬光勾边、软光铺面，明暗反差控制在 4:1 以内，暗部不死黑，保留剧院木质结构的纹理。</p>
+              </div>
+              <div class="analysis-block">
+                <h4>调色、运镜与节奏</h4>
+                <p>调色以低饱和青蓝为基底，肤色与舞台灯保留暖橙，冷暖对比克制；颗粒细腻，微反差偏高，高光有轻微 halation。运镜以缓慢手持呼吸感为主，剪辑节奏跟随音乐段落起伏，长镜头与跳切交替，营造梦游般的失重感。</p>
+              </div>
+            </div>
+
+            <div class="takeaway-box">
+              <span class="takeaway-label">🎯 今日偷师点</span>
+              <p>拍演出或人像时，用侧逆硬光勾边、前景遮挡制造窥视感，暗部保留 2 档细节，后期加轻微 halation。</p>
+            </div>
+
+            <div class="card-foot">
+              <a class="ext-link" href="https://vimeo.com/channels/staffpicks/1170851093" target="_blank" rel="noopener noreferrer">前往原页欣赏完整作品 ↗</a>
+            </div>
+          </div>
+        </article>
+        
+
+    <footer>🎨 每日 08:10 自动策展 · 暗调护眼画廊</footer>
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <img id="lbImg" src="" alt="" />
+    <p id="lbCap"></p>
+  </div>
+
+  <script>
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCap = document.getElementById('lbCap');
+    document.querySelectorAll('[data-lightbox]').forEach(el => {
+      el.addEventListener('click', () => {
+        lbImg.src = el.dataset.lightbox;
+        lbCap.textContent = el.dataset.caption || '';
+        lb.classList.add('open');
+      });
+    });
+    lb.addEventListener('click', () => lb.classList.remove('open'));
+  </script>
+</body>
+</html>

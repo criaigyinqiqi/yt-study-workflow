@@ -436,6 +436,7 @@ def render_winter_news_html(
 
     <nav class="tabs-bar" aria-label="分类筛选">
       {''.join(filter_buttons)}
+      <a class="tab-btn" href="./aesthetic.html" style="text-decoration:none;border-color:#a78bfa;color:#6d28d9;">🎨 审美画廊 ↗</a>
     </nav>
 
     {''.join(sections_html)}

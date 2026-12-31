@@ -1,0 +1,11 @@
+# 每日审美灵感策展源（高审美摄影 + 顶级短片，少而精）
+# 格式：来源名称 | RSS 地址
+
+[photo]
+Boooooom | https://www.booooooom.com/feed/
+Ignant | https://www.ignant.com/feed/
+Colossal | https://www.thisiscolossal.com/feed/
+
+[video]
+Vimeo Staff Picks | https://vimeo.com/channels/staffpicks/videos/rss
+Short of the Week | https://www.shortoftheweek.com/feed/
