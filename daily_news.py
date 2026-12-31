@@ -30,10 +30,12 @@ import requests
 from dotenv import load_dotenv
 
 from llm_client import call_llm_json, load_llm_config
+from news_web_renderer import write_winter_news_site
 
 BASE_DIR = Path(__file__).resolve().parent
 NEWS_FEEDS_FILE = BASE_DIR / "config" / "news_feeds.txt"
 NEWS_HISTORY_FILE = BASE_DIR / "data" / "news_history.json"
+DOCS_DIR = BASE_DIR / "docs"
 BEIJING_TZ = timezone(timedelta(hours=8))
 
 GROUP_ICONS: dict[str, str] = {
@@ -243,6 +245,8 @@ def curate_category_news(
 def build_news_feishu_card(
     curated_by_group: dict[str, list[dict[str, Any]]],
     date_str: str,
+    *,
+    web_url: str = "",
 ) -> dict[str, Any]:
     """构造冰雪清透主题飞书 2.0 卡片：冰蓝渐变顶栏 + 分栏概览 + 白底清透圆角折叠板块 + 深度解读。"""
     total_count = sum(len(v) for v in curated_by_group.values())
@@ -345,6 +349,25 @@ def build_news_feishu_card(
                         "padding": "4px 0px 4px 2px",
                     },
                     "elements": panel_elements,
+                }
+            )
+
+        if web_url:
+            body_elements.append(
+                {
+                    "tag": "button",
+                    "text": {
+                        "tag": "plain_text",
+                        "content": "⛷️ 打开冰雪图文完整版（飘雪 + 插画排版）",
+                    },
+                    "type": "primary_filled",
+                    "width": "fill",
+                    "behaviors": [
+                        {
+                            "type": "open_url",
+                            "default_url": web_url,
+                        }
+                    ],
                 }
             )
 
@@ -467,7 +490,13 @@ def main() -> None:
 
     now_bj = datetime.now(BEIJING_TZ)
     date_str = now_bj.strftime("%Y-%m-%d")
-    card_payload = build_news_feishu_card(curated_by_group, date_str)
+
+    # 生成冰雪主题精美网页版早报（docs/index.html）
+    index_path = write_winter_news_site(curated_by_group, date_str, DOCS_DIR)
+    print(f"❄️ 已生成冰雪网页版早报：{index_path}")
+
+    web_url = os.getenv("NEWS_WEB_URL", "").strip()
+    card_payload = build_news_feishu_card(curated_by_group, date_str, web_url=web_url)
 
     if args.dry_run:
         print(json.dumps(card_payload, ensure_ascii=False, indent=2))
