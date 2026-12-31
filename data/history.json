@@ -1,0 +1,76 @@
+{
+  "pushed_videos": {
+    "1tk9sOGI8pQ": {
+      "cache_file": "data/cache/1tk9sOGI8pQ.json",
+      "channel": "Brian to Earth",
+      "cn_title": "Insta360 Luna Ultra固件更新四大功能与改进建议",
+      "code": "1231-6",
+      "pushed_at": "2026-12-31T14:35:04+08:00",
+      "source": "关键词：camera lens gear review",
+      "title": "Insta360 is LISTENING! Now the Luna Ultra Needs THIS"
+    },
+    "322cV7lz64s": {
+      "cache_file": "data/cache/322cV7lz64s.json",
+      "channel": "Dan Kieft",
+      "cn_title": "用GPT Astra与C++生成AI视频预演工作流",
+      "code": "1231-1",
+      "pushed_at": "2026-12-31T14:07:57+08:00",
+      "source": "关键词：AI video generation workflow",
+      "title": "GPT Astra 6.3 + C++ is The Best Way To Make AI Videos"
+    },
+    "IDOdt30rAiQ": {
+      "cache_file": "data/cache/IDOdt30rAiQ.json",
+      "channel": "Affiliation",
+      "cn_title": "Kling 4.5+Claude全流程AI动画制作教程",
+      "code": "1231-2",
+      "pushed_at": "2026-12-31T14:07:57+08:00",
+      "source": "关键词：AI video generation workflow",
+      "title": "Kling 4.5 + Claude = Insane AI Animation (Full Workflow)"
+    },
+    "WOKSgSPW1YM": {
+      "cache_file": "data/cache/WOKSgSPW1YM.json",
+      "channel": "Peter McKinnon",
+      "cn_title": "Peter McKinnon 评测全球热门笔类排行榜（下）",
+      "code": "1231-2",
+      "pushed_at": "2026-12-31T13:16:24+08:00",
+      "source": "订阅频道",
+      "title": "Ranking the worlds most popular pens pt 2"
+    },
+    "bnVU0aNzQok": {
+      "cache_file": "data/cache/bnVU0aNzQok.json",
+      "channel": "Learning Screen",
+      "cn_title": "RunningHub AI 平台实测：图生视频与云端 ComfyUI 工作流",
+      "code": "1231-3",
+      "pushed_at": "2026-12-31T14:07:57+08:00",
+      "source": "关键词：ComfyUI image video tutorial",
+      "title": "I Tested RunningHub AI: Create Videos & Images Without Complex Setups"
+    },
+    "gUOe-SmydV8": {
+      "cache_file": "data/cache/gUOe-SmydV8.json",
+      "channel": "Matt Wolfe",
+      "cn_title": "Matt Wolfe AI新闻与Vibe Coding游戏实战直播",
+      "code": "1231-1",
+      "pushed_at": "2026-12-31T13:16:24+08:00",
+      "source": "订阅频道",
+      "title": "AI News + Vibe Coding Games With Chat"
+    },
+    "w6qjaLFdonI": {
+      "cache_file": "data/cache/w6qjaLFdonI.json",
+      "channel": "Moment",
+      "cn_title": "iPhone 17 Pro 电影感拍摄与达芬奇调色全流程",
+      "code": "1231-5",
+      "pushed_at": "2026-12-31T14:35:04+08:00",
+      "source": "关键词：DaVinci Resolve color grading tutorial",
+      "title": "How I Shoot Cinematic iPhone Footage + Tutorial"
+    },
+    "wZb0wN7OtKs": {
+      "cache_file": "data/cache/wZb0wN7OtKs.json",
+      "channel": "FutureGen Learning",
+      "cn_title": "用Claude Opus 5.6代码生成写实短片全流程",
+      "code": "1231-4",
+      "pushed_at": "2026-12-31T14:35:04+08:00",
+      "source": "关键词：AI video generation workflow",
+      "title": "How to Make Realistic Videos With Claude Opus 5.6: Full Process"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# YouTube 订阅频道列表（每行一个，支持 # 注释）
+# 覆盖方向：AI / AI 图片视频 / 剪辑调色 / 导演摄像灯光 / 数码科技
+
+# --- AI & AI 图片视频 ---
+UCrXSVX9a1mj8l0CMLwKgMVw  # AI Jason（AI Agent / AI UGC 视频工作流）
+UChpleBmo18P08aKCIgti38g  # Matt Wolfe（AI 新品 / 图像与视频生成工具）
+UCbfYPyITQ-7l4upoX8nvctg  # Two Minute Papers（前沿 AI 视觉与生成论文）
+UCsBjURrPoezykLs9EqgamOA  # Fireship（AI 与科技极速深度解读）
+
+# --- 剪辑 & 达芬奇调色 ---
+UCHZD22Eei2KX8wpJUzk0Bxg  # Cullen Kelly（DaVinci Resolve 电影级调色）
+UC6LqojU1x4LWWhL7QqLB8Mw  # Darren Mostyn（DaVinci Resolve 商业调色与流程）
+
+# --- 导演 / 摄像 / 灯光 / 短视频制作 ---
+UC09qASY4ixFS-KXIH6Nw0rg  # Gerald Undone（相机/灯光/影视器材硬核评测）
+UC3DkFux8Iv-aYnTRWzwaiBA  # Peter McKinnon（摄影/剪辑/短视频创作）
+
+# --- 数码 & 科技 ---
+UCBJycsmduvYEL83R_U4JriQ  # Marques Brownlee / MKBHD（数码与前沿科技）

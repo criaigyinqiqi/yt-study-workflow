@@ -1,0 +1,65 @@
+{
+  "code": "1231-6",
+  "video_id": "1tk9sOGI8pQ",
+  "url": "https://www.youtube.com/watch?v=1tk9sOGI8pQ",
+  "source_label": "关键词：camera lens gear review",
+  "subtitle_lang": "en",
+  "metadata": {
+    "id": "1tk9sOGI8pQ",
+    "title": "Insta360 is LISTENING! Now the Luna Ultra Needs THIS",
+    "channel": "Brian to Earth",
+    "duration": 598,
+    "upload_date": "20261229",
+    "webpage_url": "https://www.youtube.com/watch?v=1tk9sOGI8pQ",
+    "view_count": 14232
+  },
+  "notes": {
+    "cn_title": "Insta360 Luna Ultra固件更新四大功能与改进建议",
+    "category": "数码科技",
+    "worth_level": "值得一看",
+    "verdict": "详细解读Luna Ultra新固件四大实用功能，并给出未来改进建议，适合该机用户参考。",
+    "summary": "视频介绍了Insta360 Luna Ultra最新固件更新的四个核心功能：自定义焦距、色调调整、自定义按钮以及预设与配方。作者结合自身拍摄经验，说明了这些功能如何解决白平衡漂移、操作效率低等问题，并分享了四个预设配置及配方码。最后，作者提出了未来更新希望加入的ISO/快门实时调整、曝光工具、A-B点运镜和自定义LUT导入等建议。",
+    "key_points": [
+      "自定义焦距：可在设置中关闭不常用的焦距（如2x、6x、15x），仅影响变焦拨杆，触摸屏仍可访问所有焦段。",
+      "色调调整：新增Tint锁定功能，可固定白平衡色调（如0 tint），避免自动/手动切换时出现偏品红的问题，提升后期调色一致性。",
+      "自定义按钮：左右按钮现在拥有相同的可选功能，作者设置左键单击翻转、双击切换云台模式，右键单击回中、双击切换预设。",
+      "预设与配方：可保存拍摄模式、曝光、云台模式等，作者创建了电影（24fps S-Log）、慢动作（4K60）、社交媒体（30fps vivid）和夜间四个预设，并分享配方码。",
+      "配方码分享：每个预设生成独立代码，在Insta360 App中输入即可加载，作者提供了四个预设码（BTO-B2B8G等）。",
+      "其他更新：Leica Portrait支持Ultra Photo、Live Frame、App面部修饰、面部曝光改进，以及4K30下快门可降至1/5秒。",
+      "未来建议：录制中调整ISO/快门、屏幕显示直方图或曝光计、自定义显示模式、A-B点运镜（带缓入缓出）、导入自定义LUT（参考Blackmagic Camera App）、预设保存焦距。"
+    ],
+    "chapters": [
+      {
+        "start_ms": 0,
+        "start": "00:00:00",
+        "title": "更新概述与自定义焦距",
+        "summary": "介绍固件更新四大功能，并演示如何关闭不常用焦距（2x、6x、15x），仅影响变焦拨杆，触摸屏仍可访问所有焦段。"
+      },
+      {
+        "start_ms": 67000,
+        "start": "00:01:07",
+        "title": "色调调整解决白平衡漂移",
+        "summary": "新增Tint锁定功能，可固定白平衡色调（如0 tint），避免自动/手动切换时出现偏品红的问题，提升后期调色一致性。"
+      },
+      {
+        "start_ms": 148000,
+        "start": "00:02:28",
+        "title": "自定义按钮功能扩展",
+        "summary": "左右按钮现在拥有相同的可选功能，作者设置左键单击翻转、双击切换云台模式，右键单击回中、双击切换预设。"
+      },
+      {
+        "start_ms": 188000,
+        "start": "00:03:08",
+        "title": "预设与配方功能详解",
+        "summary": "可保存拍摄模式、曝光、云台模式等，作者创建了电影、慢动作、社交媒体和夜间四个预设，并分享配方码。"
+      },
+      {
+        "start_ms": 324000,
+        "start": "00:05:24",
+        "title": "其他更新与未来改进建议",
+        "summary": "介绍Leica Portrait、Live Frame等小更新，并提出未来希望加入录制中调整ISO/快门、屏幕直方图、A-B点运镜和自定义LUT导入等建议。"
+      }
+    ]
+  },
+  "cached_at": "2026-12-31T14:36:40+08:00"
+}

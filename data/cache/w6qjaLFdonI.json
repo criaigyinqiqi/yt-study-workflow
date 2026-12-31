@@ -1,0 +1,66 @@
+{
+  "code": "1231-5",
+  "video_id": "w6qjaLFdonI",
+  "url": "https://www.youtube.com/watch?v=w6qjaLFdonI",
+  "source_label": "关键词：DaVinci Resolve color grading tutorial",
+  "subtitle_lang": "en",
+  "metadata": {
+    "id": "w6qjaLFdonI",
+    "title": "How I Shoot Cinematic iPhone Footage + Tutorial",
+    "channel": "Moment",
+    "duration": 553,
+    "upload_date": "20261229",
+    "webpage_url": "https://www.youtube.com/watch?v=w6qjaLFdonI",
+    "view_count": 16365
+  },
+  "notes": {
+    "cn_title": "iPhone 17 Pro 电影感拍摄与达芬奇调色全流程",
+    "category": "拍摄灯光",
+    "worth_level": "值得一看",
+    "verdict": "完整演示iPhone电影感拍摄的器材、手动参数与达芬奇胶片调色流程，实操性强。",
+    "summary": "视频以东京街头实拍为例，展示用iPhone 17 Pro配合Moment Pro Camera 2、Quick Lock可变ND滤镜拍摄电影感素材的完整流程。核心在于全手动控制：4K ProRes 422 HQ、Apple Log 2、25fps、1/50快门、低ISO，并用VND控制曝光。对焦上根据场景切换自动与手动，手动时开启峰值与4倍放大，防抖设为中等。后期在DaVinci Resolve中使用Film Vision Pro Power Grade，经色彩空间转换到ARRI Log C3，选择Vision3 500T负片与Kodachrome印片LUT，再逐镜头微调曝光、白平衡与饱和度。",
+    "key_points": [
+      "拍摄格式：4K Apple ProRes 422 HQ、Apple Log 2，25fps，快门1/50秒以获得自然运动模糊。",
+      "ISO手动控制在最低（亮处ISO 54，暗处最高约ISO 500），曝光靠Quick Lock 2-7档可变ND调节。",
+      "器材：iPhone 17 Pro + Moment Camera Case + Quick Lock VND滤镜，未使用外接镜头。",
+      "对焦策略：无前景干扰时用自动对焦；预计有前景穿过时锁定手动对焦，避免焦点来回跳动。",
+      "辅助工具：开启对焦峰值与4倍对焦放大（focus loop）确认锐度；防抖设为Medium保留手持感。",
+      "调色流程：DaVinci Resolve中Film Vision Pro Power Grade，色彩空间转换输入设为Apple Log 2 / Apple Log，输出ARRI Log C3。",
+      "胶片模拟选择：负片选Vision3 500T（钨丝灯平衡），印片选SH2 Kodachrome LUT，也可选SD1 Kodak 2383。",
+      "所有片段放入同一Group，再逐条微调曝光、白平衡和饱和度以匹配不同光线。"
+    ],
+    "chapters": [
+      {
+        "start_ms": 0,
+        "start": "00:00:00",
+        "title": "东京街头成片展示",
+        "summary": "展示用iPhone 17 Pro在东京日本桥与银座拍摄的电影感序列，作为全片效果预览。"
+      },
+      {
+        "start_ms": 102000,
+        "start": "00:01:42",
+        "title": "教程概览与器材",
+        "summary": "介绍将讲解器材、Pro Camera 2设置与达芬奇调色；器材为iPhone 17 Pro、Moment相机壳与Quick Lock 2-7档VND。"
+      },
+      {
+        "start_ms": 200000,
+        "start": "00:03:20",
+        "title": "画质与曝光设置",
+        "summary": "使用Moment Pro Camera 2全手动控制，拍摄4K ProRes 422 HQ Apple Log 2、25fps、1/50快门，低ISO配合VND调曝光。"
+      },
+      {
+        "start_ms": 285000,
+        "start": "00:04:45",
+        "title": "对焦与防抖设置",
+        "summary": "根据前景干扰切换自动/手动对焦，手动时开峰值与4倍放大；防抖设为Medium保留自然手持感。"
+      },
+      {
+        "start_ms": 375000,
+        "start": "00:06:15",
+        "title": "达芬奇胶片调色",
+        "summary": "用Film Vision Pro Power Grade，色彩空间转换到ARRI Log C3，选Vision3 500T负片与Kodachrome印片LUT，再逐镜头微调。"
+      }
+    ]
+  },
+  "cached_at": "2026-12-31T14:36:40+08:00"
+}

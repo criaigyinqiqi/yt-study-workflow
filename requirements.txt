@@ -1,0 +1,6 @@
+openai>=1.50.0
+yt-dlp>=2025.1.15
+youtube-transcript-api>=1.0.0
+feedparser>=6.0.11
+requests>=2.32.0
+python-dotenv>=1.0.1

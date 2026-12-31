@@ -1,0 +1,78 @@
+{
+  "code": "1231-2",
+  "video_id": "IDOdt30rAiQ",
+  "url": "https://www.youtube.com/watch?v=IDOdt30rAiQ",
+  "source_label": "关键词：AI video generation workflow",
+  "subtitle_lang": "en",
+  "metadata": {
+    "id": "IDOdt30rAiQ",
+    "title": "Kling 4.5 + Claude = Insane AI Animation (Full Workflow)",
+    "channel": "Affiliation",
+    "duration": 839,
+    "upload_date": "20261225",
+    "webpage_url": "https://www.youtube.com/watch?v=IDOdt30rAiQ",
+    "view_count": 170867
+  },
+  "notes": {
+    "cn_title": "Kling 4.5+Claude全流程AI动画制作教程",
+    "category": "AI图视",
+    "worth_level": "值得一看",
+    "verdict": "完整演示从故事到成片的AI动画工作流，强调风格DNA与首尾帧控制，实操性强。",
+    "summary": "视频演示了使用Claude自定义技能文件生成故事包，再通过Higgsfield平台调用Kling 4.5生成角色、场景、分镜和视频的完整流程。核心在于用风格DNA保证视觉一致性，并用首尾帧锁定视频方向，最后在CapCut中简单剪辑。整套方法可重复，减少随机性和废片。",
+    "key_points": [
+      "在Claude中加载自定义技能文件，输入故事想法即可生成包含角色、场景、风格DNA和分镜提示的完整故事包。",
+      "风格DNA（style line）需锁定并附加到每个视频提示中，确保所有生成画面风格统一。",
+      "在Higgsfield Cinema Studio中建立项目文件夹结构：角色、场景、物体、分镜、场景等，便于资产管理。",
+      "角色生成使用Muse Image 2模型，16:9、2K质量，批量生成2-4张挑选；角色表包含特写、全身正面和背面。",
+      "纯灰背景用于角色和物体生成，避免白色背景的硬光影响。",
+      "分镜生成使用Nano Banana 3模型，2:3比例、2K质量，按Claude指定的顺序附加参考图。",
+      "视频生成选择Kling 4.5的frames模式，填入起始帧和结束帧，设置480p测试或1080p成片，时长匹配提示。",
+      "最后在CapCut中按顺序拼接视频，剪掉尴尬停顿，添加背景音乐和旁白。"
+    ],
+    "chapters": [
+      {
+        "start_ms": 0,
+        "start": "00:00:00",
+        "title": "成片展示与流程概览",
+        "summary": "展示用Kling 4.5生成的动画片段，介绍无需动画或剪辑基础即可制作病毒式AI动画，并概述Claude+Higgsfield工作流。"
+      },
+      {
+        "start_ms": 218000,
+        "start": "00:03:38",
+        "title": "Claude生成故事包",
+        "summary": "在Claude中加载自定义技能文件，输入故事想法（如《地狱乐园》风格动作动画），生成包含风格DNA、角色、场景和分镜提示的完整故事包。"
+      },
+      {
+        "start_ms": 337000,
+        "start": "00:05:37",
+        "title": "Higgsfield项目搭建",
+        "summary": "在Higgsfield Cinema Studio创建项目，建立角色、场景、物体、分镜和场景文件夹，为后续资产生成做准备。"
+      },
+      {
+        "start_ms": 372000,
+        "start": "00:06:12",
+        "title": "生成角色与场景资产",
+        "summary": "使用Muse Image 2生成角色表（16:9、2K、批量2-4张），强调灰背景和风格DNA一致性；同样流程生成场景和物体。"
+      },
+      {
+        "start_ms": 522000,
+        "start": "00:08:42",
+        "title": "生成漫画分镜预览",
+        "summary": "可选步骤：用Nano Banana 3生成2:3分镜图，按Claude指定顺序附加角色、场景和物体参考图，预览镜头效果。"
+      },
+      {
+        "start_ms": 591000,
+        "start": "00:09:51",
+        "title": "首尾帧生成视频",
+        "summary": "根据分镜提示生成每个场景的起始帧和结束帧，再在Kling 4.5的frames模式下填入首尾帧和视频提示，设置时长生成视频。"
+      },
+      {
+        "start_ms": 761000,
+        "start": "00:12:41",
+        "title": "CapCut剪辑与成片",
+        "summary": "将生成的视频按顺序导入CapCut，剪掉停顿和废帧，添加背景音乐和旁白，完成最终成片。"
+      }
+    ]
+  },
+  "cached_at": "2026-12-31T14:08:44+08:00"
+}

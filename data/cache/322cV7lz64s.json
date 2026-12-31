@@ -1,0 +1,84 @@
+{
+  "code": "1231-1",
+  "video_id": "322cV7lz64s",
+  "url": "https://www.youtube.com/watch?v=322cV7lz64s",
+  "source_label": "关键词：AI video generation workflow",
+  "subtitle_lang": "en",
+  "metadata": {
+    "id": "322cV7lz64s",
+    "title": "GPT Astra 6.3 + C++ is The Best Way To Make AI Videos",
+    "channel": "Dan Kieft",
+    "duration": 952,
+    "upload_date": "20261228",
+    "webpage_url": "https://www.youtube.com/watch?v=322cV7lz64s",
+    "view_count": 235636
+  },
+  "notes": {
+    "cn_title": "用GPT Astra与C++生成AI视频预演工作流",
+    "category": "AI图视",
+    "worth_level": "值得一看",
+    "verdict": "展示用C++生成3D预演并接入AI视频模型的全流程，省积分且可控性强。",
+    "summary": "视频演示了如何结合GPT Astra 6.3与C++代码生成AI视频预演（Previs）：先通过Higgsfield MCP生成故事板与资产，再让AI输出C++预演视频，并自建3D编辑器调整机位、镜头与风格。作者对比了Seedance 2.6、Muse Video 2、Happy One、Magi 2等模型，发现越简化的预演参考效果越好，最终用Claude Opus 5.6生成提示词并产出成片。",
+    "key_points": [
+      "安装Higgsfield MCP到Codex，用同一提示词在ChatGPT Image、Midjourney、Seedream、Nano Banana生成故事板对比选优。",
+      "用简单提示词让AI基于故事板生成C++预演视频，包含全部12个镜头与音效，全程不消耗视频生成积分。",
+      "自建3D预演编辑器支持轨道相机、镜头焦距、倾斜、抖动、平移及导演视角（每镜头5种角度）切换。",
+      "预演真实度滑块可调至块状/卡通风格，并给角色上色（如红人、蓝人）便于提示词精准描述动作。",
+      "关键结论：预演越简略（bare bones）作为参考效果越好，过于写实反而让Seedance保留块状纹理。",
+      "在Higgsfield中对比Seedance 2.6、Muse Video 2、Happy One、Magi 2，Seedance 2.6效果最佳但最贵。",
+      "用Claude Opus 5.6配合Seedance 2.5/2.6提示词技能，输入角色参考图与预演视频生成最终提示词。",
+      "编辑器支持导出序列、调整角色颜色/下颌/光照/模糊/太阳角度，并可完全用C++代码生成整段视频。"
+    ],
+    "chapters": [
+      {
+        "start_ms": 0,
+        "start": "00:00:00",
+        "title": "C++预演工作流概览",
+        "summary": "介绍用GPT Astra 6.3与C++制作AI视频预演的核心思路，对比Claude Opus 5.6的可用性，并展示最终预演效果。"
+      },
+      {
+        "start_ms": 70000,
+        "start": "00:01:10",
+        "title": "安装MCP与生成故事板",
+        "summary": "安装Higgsfield MCP到Codex，生成飞车与四足步行者资产，并用四个图像模型生成故事板对比选优。"
+      },
+      {
+        "start_ms": 231000,
+        "start": "00:03:51",
+        "title": "生成C++预演视频",
+        "summary": "用简单提示词让AI基于12镜头故事板生成带音效的C++预演视频，仅消耗ChatGPT额度，不生成正式视频。"
+      },
+      {
+        "start_ms": 316000,
+        "start": "00:05:16",
+        "title": "自建3D预演编辑器",
+        "summary": "展示自建编辑器：可轨道旋转相机、调焦距、倾斜、抖动、平移，并支持导演视角一键切换5种机位角度。"
+      },
+      {
+        "start_ms": 459000,
+        "start": "00:07:39",
+        "title": "预演简化度与参考效果",
+        "summary": "通过真实度滑块将预演调至块状卡通风格并给角色上色，发现越简略的预演作为参考效果越好，避免Seedance保留块状纹理。"
+      },
+      {
+        "start_ms": 629000,
+        "start": "00:10:29",
+        "title": "导出序列与模型对比",
+        "summary": "导出预演序列，在Higgsfield中对比Seedance 2.6、Muse Video 2、Happy One、Magi 2的生成效果，Seedance 2.6最佳但最贵。"
+      },
+      {
+        "start_ms": 730000,
+        "start": "00:12:10",
+        "title": "Claude生成提示词与成片",
+        "summary": "用Claude Opus 5.6配合Seedance提示词技能，输入角色参考与预演视频生成提示词，迭代加速后产出最终成片。"
+      },
+      {
+        "start_ms": 821000,
+        "start": "00:13:41",
+        "title": "编辑器进阶功能与纯代码视频",
+        "summary": "演示角色颜色、下颌、光照、模糊、太阳角度调整，并展示完全用C++代码生成的整段视频，说明其比Blender/ThreeJS更快更便宜。"
+      }
+    ]
+  },
+  "cached_at": "2026-12-31T14:08:44+08:00"
+}

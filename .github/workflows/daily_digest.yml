@@ -1,0 +1,74 @@
+name: YouTube Daily Study Digest
+
+on:
+  schedule:
+    # 每天北京时间 08:00（UTC 00:00）自动运行
+    - cron: '0 0 * * *'
+  # 支持在 GitHub Actions 页面随时手动点击测试
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install system dependencies (ffmpeg)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Prepare optional YouTube cookies
+        if: ${{ secrets.YT_COOKIES_TXT != '' }}
+        env:
+          YT_COOKIES_TXT: ${{ secrets.YT_COOKIES_TXT }}
+        run: |
+          printf '%s' "$YT_COOKIES_TXT" > /tmp/yt_cookies.txt
+          echo "YT_COOKIES_FILE=/tmp/yt_cookies.txt" >> "$GITHUB_ENV"
+
+      - name: Run daily YouTube digest
+        env:
+          LLM_PROVIDER: ${{ secrets.LLM_PROVIDER || 'deepseek' }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          FEISHU_WEBHOOK_SECRET: ${{ secrets.FEISHU_WEBHOOK_SECRET }}
+          LOOKBACK_HOURS: ${{ vars.LOOKBACK_HOURS || '24' }}
+          KEYWORD_LOOKBACK_DAYS: ${{ vars.KEYWORD_LOOKBACK_DAYS || '7' }}
+          KEYWORD_MAX_RESULTS: ${{ vars.KEYWORD_MAX_RESULTS || '2' }}
+          DAILY_MAX_VIDEOS: ${{ vars.DAILY_MAX_VIDEOS || '10' }}
+          NOTIFY_ON_EMPTY: ${{ vars.NOTIFY_ON_EMPTY || 'false' }}
+        run: python daily_digest.py
+
+      - name: Clean up cookies file
+        if: always()
+        run: rm -f /tmp/yt_cookies.txt
+
+      - name: Commit updated history and digest cache
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/history.json data/cache/
+            git commit -m "chore(digest): update history and study cache [skip ci]"
+            git push
+          else
+            echo "No changes in data/"
+          fi

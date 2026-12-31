@@ -1,0 +1,72 @@
+{
+  "code": "1231-3",
+  "video_id": "bnVU0aNzQok",
+  "url": "https://www.youtube.com/watch?v=bnVU0aNzQok",
+  "source_label": "关键词：ComfyUI image video tutorial",
+  "subtitle_lang": "en",
+  "metadata": {
+    "id": "bnVU0aNzQok",
+    "title": "I Tested RunningHub AI: Create Videos & Images Without Complex Setups",
+    "channel": "Learning Screen",
+    "duration": 604,
+    "upload_date": "20261227",
+    "webpage_url": "https://www.youtube.com/watch?v=bnVU0aNzQok",
+    "view_count": 40765
+  },
+  "notes": {
+    "cn_title": "RunningHub AI 平台实测：图生视频与云端 ComfyUI 工作流",
+    "category": "AI工具",
+    "worth_level": "值得一看",
+    "verdict": "适合想免部署体验图生视频与云端 ComfyUI 的创作者，含实操演示与提示词技巧。",
+    "summary": "视频实测 RunningHub AI 一体化创作平台，演示了 Quick Create 图生视频与云端 ComfyUI 工作流两大核心功能。Quick Create 只需上传参考图并输入提示词即可生成视频，作者强调提示词应聚焦主体运动、环境与镜头运动三要素，并通过微调提示词迭代优化结果。ComfyUI 部分展示了从 10 万+ 工作流库中搜索并直接运行产品背景替换工作流，无需本地 GPU 与依赖配置，仅需修改输入节点与提示词即可复用工作流。平台还提供 AI Canvas、AI Agents 与预置应用，覆盖短视频、电商与影视创意场景。",
+    "key_points": [
+      "平台聚合 8000+ AI 模型版本与 100,000+ ComfyUI 工作流，浏览器内直接运行，无需本地部署 GPU 环境",
+      "Quick Create 图生视频流程：上传参考图 → 输入提示词 → 选择模型/画幅/分辨率/时长 → 生成",
+      "图生视频提示词三要素：主体运动、环境变化、镜头运动；避免在单条提示词中堆叠无关动作",
+      "迭代优化方法：不重头开始，仅微调提示词（如放慢镜头、增强自然光、提升海浪真实感）后重新生成对比",
+      "ComfyUI 工作流使用技巧：无需理解全部节点，只需定位图像输入节点与提示词节点，其余保持默认即可运行",
+      "参考图质量直接影响成品，建议使用主体清晰、构图完整、光线良好的图片",
+      "同一工作流可通过修改提示词复用，快速切换暗调奢华、暖木桌面等不同商业摄影风格",
+      "平台还提供 AI Canvas（RHTV）、AI Agents 及一键漫画短剧等预置应用"
+    ],
+    "chapters": [
+      {
+        "start_ms": 0,
+        "start": "00:00:00",
+        "title": "平台定位与核心功能概览",
+        "summary": "介绍 RunningHub 为一体化 AI 创作平台，聚合 8000+ 模型版本、10 万+ ComfyUI 工作流、AI Canvas 与 AI Agents，免本地部署。"
+      },
+      {
+        "start_ms": 91000,
+        "start": "00:01:31",
+        "title": "Quick Create 图生视频实操",
+        "summary": "上传度假村参考图，输入海浪、棕榈树、暖光与慢速运镜提示词，设置 16:9 画幅与时长后生成视频。"
+      },
+      {
+        "start_ms": 231000,
+        "start": "00:03:51",
+        "title": "提示词迭代与优化技巧",
+        "summary": "通过微调提示词（放慢镜头、增强自然光、提升海浪真实感）重新生成并对比，强调提示词三要素与避免堆叠无关动作。"
+      },
+      {
+        "start_ms": 280000,
+        "start": "00:04:40",
+        "title": "应用场景与云端 ComfyUI 引入",
+        "summary": "列举短视频、电商产品视频与影视创意三类应用场景，并引出云端 ComfyUI 解决本地部署 GPU 与依赖难题。"
+      },
+      {
+        "start_ms": 357000,
+        "start": "00:05:57",
+        "title": "云端 ComfyUI 产品图工作流",
+        "summary": "在 10 万+ 工作流库搜索产品背景替换工作流，定位图像输入与提示词节点，保持默认参数运行，生成棚拍风格产品图。"
+      },
+      {
+        "start_ms": 482000,
+        "start": "00:08:02",
+        "title": "工作流复用与平台总结",
+        "summary": "演示修改提示词复用同一工作流切换暗调奢华、暖木桌面等风格，并总结 Quick Create 与 ComfyUI 的适用人群差异。"
+      }
+    ]
+  },
+  "cached_at": "2026-12-31T14:08:44+08:00"
+}

@@ -1,0 +1,40 @@
+{
+  "code": "1231-1",
+  "video_id": "gUOe-SmydV8",
+  "url": "https://www.youtube.com/watch?v=gUOe-SmydV8",
+  "source_label": "订阅频道",
+  "subtitle_lang": "",
+  "metadata": {
+    "id": "gUOe-SmydV8",
+    "title": "AI News + Vibe Coding Games With Chat",
+    "channel": "Matt Wolfe",
+    "duration": 12683,
+    "upload_date": "20261231",
+    "webpage_url": "https://www.youtube.com/watch?v=gUOe-SmydV8",
+    "view_count": 10765
+  },
+  "notes": {
+    "cn_title": "Matt Wolfe AI新闻与Vibe Coding游戏实战直播",
+    "category": "AI工具",
+    "worth_level": "按需浏览",
+    "verdict": "适合关注AI动态与Vibe Coding实操的观众，但无字幕且时长超3.5小时，精学成本高。",
+    "summary": "视频为Matt Wolfe的AI新闻播报与Vibe Coding游戏开发直播，展示用AI辅助编程制作僵尸游戏与狼模拟器两个项目。由于缺少字幕，具体技术细节与结论无法核实，仅能依据标题与简介判断内容方向。",
+    "key_points": [
+      "AI新闻速览与行业动态讨论",
+      "Vibe Coding概念与AI辅助游戏开发流程",
+      "Zombie Game项目（GitHub: mreflow/deadfall-game）",
+      "Wolf Simulator项目（GitHub: mreflow/wolf-simulator）",
+      "直播形式与聊天互动环节",
+      "两个开源游戏项目的代码仓库可供参考"
+    ],
+    "chapters": [
+      {
+        "start_ms": 0,
+        "start": "00:00:00",
+        "title": "AI新闻与Vibe Coding直播",
+        "summary": "AI新闻播报及用Vibe Coding开发僵尸游戏与狼模拟器的直播全程。"
+      }
+    ]
+  },
+  "cached_at": "2026-12-31T13:16:55+08:00"
+}

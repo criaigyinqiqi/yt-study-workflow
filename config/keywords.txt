@@ -1,0 +1,19 @@
+# YouTube 关键词雷达列表（按 [分类] 分组，支持 # 注释）
+# 每日选片会按分类轮询配额，确保每个大类都能均衡收录
+
+[AI 与 AI 图视]
+AI video generation workflow
+ComfyUI image video tutorial
+AI Agent workflow tutorial
+
+[剪辑与调色]
+DaVinci Resolve color grading tutorial
+video editing storytelling workflow
+
+[导演、摄像与灯光]
+cinematography lighting breakdown
+filmmaking directing camera techniques
+
+[数码与科技]
+camera lens gear review
+consumer tech review
