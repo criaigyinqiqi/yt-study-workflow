@@ -20,3 +20,4 @@ BBC Sport 曼联 | https://feeds.bbci.co.uk/sport/football/teams/manchester-unit
 Guitar World | https://www.guitarworld.com/feeds/all
 Premier Guitar | https://www.premierguitar.com/feeds/feed.rss
 Guitar.com | https://guitar.com/feed/
+MusicRadar | https://www.musicradar.com/feeds.xml

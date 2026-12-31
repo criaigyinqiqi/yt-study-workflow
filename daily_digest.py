@@ -680,24 +680,26 @@ def build_feishu_card(items: list[dict[str, Any]], date_str: str) -> dict[str, A
                 if item_idx < len(grp_items) - 1:
                     panel_elements.append({"tag": "hr"})
 
-            # 大标题附带本分类条数与简短标题预览
+            # 白底清透圆角折叠板块 + 头条预览
+            first_cn = str(grp_items[0]["digest"].get("cn_title") or grp_items[0]["candidate"].title)
+            first_preview = first_cn[:18] + ("…" if len(first_cn) > 18 else "")
             body_elements.append(
                 {
                     "tag": "collapsible_panel",
                     "element_id": f"cat_panel_{panel_idx}",
                     "expanded": False,
-                    "background_color": "grey",
+                    "background_color": "default",
                     "direction": "vertical",
-                    "vertical_spacing": "8px",
-                    "padding": "8px 12px 8px 12px",
-                    "border": {"color": "grey", "corner_radius": "6px"},
+                    "vertical_spacing": "10px",
+                    "padding": "10px 14px 10px 14px",
+                    "border": {"color": "grey", "corner_radius": "10px"},
                     "header": {
                         "title": {
                             "tag": "markdown",
-                            "content": f"**{icon} {grp_name}（{len(grp_items)} 条）**",
+                            "content": f"**{icon} {grp_name}（{len(grp_items)} 条）**\n<font color='grey'>精选：{first_preview}</font>",
                         },
                         "vertical_align": "center",
-                        "padding": "4px 0px 4px 4px",
+                        "padding": "4px 0px 4px 2px",
                     },
                     "elements": panel_elements,
                 }
@@ -707,7 +709,7 @@ def build_feishu_card(items: list[dict[str, Any]], date_str: str) -> dict[str, A
             {
                 "tag": "markdown",
                 "content": (
-                    "<font color='grey'>💡 想精学哪条？直接告诉我编号（如 `1231-1`），"
+                    "<font color='grey'>⛷️ 想精学哪条？直接告诉我编号（如 `1231-1`），"
                     "我帮你下载 4K 并直接复用章节无损写入进度条！</font>"
                 ),
             }
@@ -722,8 +724,19 @@ def build_feishu_card(items: list[dict[str, Any]], date_str: str) -> dict[str, A
                 "template": "blue",
                 "title": {
                     "tag": "plain_text",
-                    "content": f"🎬 YouTube 每日精学选片 | {date_str}（共 {len(items)} 条）",
+                    "content": f"🎬 ⛷️ YouTube 每日精学选片 | {date_str}",
                 },
+                "subtitle": {
+                    "tag": "plain_text",
+                    "content": "AI 影视 · 拍摄布光 · 剪辑调色 · 叙事创作 · 器材科技",
+                },
+                "text_tag_list": [
+                    {
+                        "tag": "text_tag",
+                        "text": {"tag": "plain_text", "content": f"共 {len(items)} 条"},
+                        "color": "blue",
+                    }
+                ],
             },
             "body": {
                 "direction": "vertical",

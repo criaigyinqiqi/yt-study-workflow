@@ -43,15 +43,20 @@ GROUP_ICONS: dict[str, str] = {
     "吉他与音乐": "🎸",
 }
 
-NEWS_SYSTEM_PROMPT = """你是一位干练的个人早报主编。
-请从用户提供的某单一分类候选新闻列表中，去重、剔除低质水稿或重复报道，挑选出最有价值的 3~5 条精选资讯，并输出严格合法的 JSON 对象（不要输出额外文字或 Markdown 围栏）：
+NEWS_SYSTEM_PROMPT = """你是一位资深的个人深度早报主编。
+请从用户提供的某单一分类候选新闻列表中，去重、剔除低质水稿或重复报道，挑选出最有价值的 4~5 条精选资讯，并写出内容充实、信息密度高的深度中文早报。
 
+输出严格合法的 JSON 对象（不要输出额外文字或 Markdown 围栏）：
 {
   "items": [
     {
       "tag": "2~4字短标签（如：大模型、新品发布、软件更新、战报、转会、伤病、效果器、吉他评测、技巧）",
-      "title": "精准的中文新闻标题（15~28字，客观克制，禁用标题党）",
-      "summary": "1~2 句话讲清核心事实与为什么值得关注（35~75字）",
+      "title": "精准有信息量的中文新闻标题（15~28字，客观克制，禁用标题党）",
+      "summary": "详实的深度解读（80~130字）：讲清具体发生了什么、核心参数/数据/背景脉络，以及为什么值得关注，不要只是翻译标题。",
+      "highlights": [
+        "关键看点 1（具体细节、参数、时间节点或对创作者/球迷的影响，18~35字）",
+        "关键看点 2（具体细节、参数、时间节点或实操启发，18~35字）"
+      ],
       "source": "媒体来源名（沿用输入中的来源名）",
       "url": "原新闻链接（必须原样保留输入中的 URL，不可编造）"
     }
@@ -59,9 +64,9 @@ NEWS_SYSTEM_PROMPT = """你是一位干练的个人早报主编。
 }
 
 要求：
-1. 同一事件如被多家媒体报道，只合并保留最权威的 1 条。
+1. 同一事件如被多家媒体报道，合并提炼最全面权威的 1 条。
 2. 全部使用简体中文撰写，保留必要的英文品牌/产品/球员/型号原名。
-3. 若该分类确实没有值得看的新闻，可返回少于 3 条或空数组。
+3. 内容必须充实具体，让读者在飞书里直接就能看懂前因后果与核心亮点。
 """
 
 
@@ -125,7 +130,7 @@ def _clean_html(raw: str) -> str:
     text = html.unescape(raw or "")
     text = re.sub(r"<[^>]+>", " ", text)
     text = re.sub(r"\s+", " ", text).strip()
-    return text[:260]
+    return text[:450]
 
 
 def fetch_group_articles(
@@ -189,13 +194,13 @@ def curate_category_news(
     group: str,
     articles: list[NewsArticle],
     *,
-    max_items: int = 4,
+    max_items: int = 5,
 ) -> list[dict[str, Any]]:
     if not articles:
         return []
 
     # 限制喂给大模型的候选条数，保持低耗与高信噪比
-    candidates = articles[:18]
+    candidates = articles[:20]
     lines = [f"当前分类：{group}", f"目标精选数量：最多 {max_items} 条", "", "候选新闻列表："]
     for idx, a in enumerate(candidates, start=1):
         lines.append(f"{idx}. [{a.source}] {a.title}")
@@ -207,7 +212,7 @@ def curate_category_news(
         NEWS_SYSTEM_PROMPT,
         "\n".join(lines),
         temperature=0.2,
-        max_tokens=2048,
+        max_tokens=3072,
     )
     raw_items = result.get("items") or []
     valid_urls = {a.url for a in candidates}
@@ -219,11 +224,13 @@ def curate_category_news(
         title = str(item.get("title") or "").strip()
         if not title or url not in valid_urls:
             continue
+        highlights = [str(h).strip() for h in (item.get("highlights") or []) if str(h).strip()][:2]
         curated.append(
             {
                 "tag": str(item.get("tag") or "资讯").strip(),
                 "title": title,
                 "summary": str(item.get("summary") or "").strip(),
+                "highlights": highlights,
                 "source": str(item.get("source") or "").strip(),
                 "url": url,
             }
@@ -237,7 +244,7 @@ def build_news_feishu_card(
     curated_by_group: dict[str, list[dict[str, Any]]],
     date_str: str,
 ) -> dict[str, Any]:
-    """构造飞书 2.0 可折叠分类早报卡片（青绿色标题，与蓝色 YouTube 选片卡片明显区分）。"""
+    """构造冰雪清透主题飞书 2.0 卡片：冰蓝渐变顶栏 + 分栏概览 + 白底清透圆角折叠板块 + 深度解读。"""
     total_count = sum(len(v) for v in curated_by_group.values())
     body_elements: list[dict[str, Any]] = []
 
@@ -245,61 +252,97 @@ def build_news_feishu_card(
         body_elements.append(
             {
                 "tag": "markdown",
-                "content": "今日各订阅资讯源暂无新的精选新闻。",
+                "content": "❄️ 今日各订阅资讯源暂无新的精选新闻，好好享受安静的早晨。",
             }
         )
     else:
-        badges = []
         non_empty_groups: list[tuple[str, str, list[dict[str, Any]]]] = []
         for grp, items in curated_by_group.items():
             if not items:
                 continue
             icon = GROUP_ICONS.get(grp, "📌")
             non_empty_groups.append((grp, icon, items))
-            badges.append(f"{icon} {grp}（{len(items)}）")
+
+        # 顶部多栏概览卡片（column_set），清爽替代杂乱横排文字
+        stat_columns = []
+        for grp, icon, items in non_empty_groups[:4]:
+            short_name = grp.split("与", 1)[0]
+            stat_columns.append(
+                {
+                    "tag": "column",
+                    "width": "weighted",
+                    "weight": 1,
+                    "vertical_align": "center",
+                    "elements": [
+                        {
+                            "tag": "markdown",
+                            "content": f"{icon} **{short_name}**\n<font color='blue'>**{len(items)}**</font> <font color='grey'>条</font>",
+                            "text_align": "center",
+                        }
+                    ],
+                }
+            )
+        if stat_columns:
+            body_elements.append(
+                {
+                    "tag": "column_set",
+                    "flex_mode": "bisect",
+                    "background_style": "default",
+                    "horizontal_spacing": "small",
+                    "columns": stat_columns,
+                }
+            )
 
         body_elements.append(
             {
                 "tag": "markdown",
-                "content": (
-                    "<font color='grey'>点击下方分类大标题展开今日 3 分钟早报</font>\n"
-                    f"**今日板块**：{'  |  '.join(badges)}"
-                ),
+                "content": "<font color='grey'>⛷️ 点击下方任意板块大标题，展开今日深度文字解读与核心看点</font>",
             }
         )
 
+        # 白底清透圆角折叠板块（不再灰蒙蒙一片）
         for idx, (grp, icon, items) in enumerate(non_empty_groups, start=1):
             panel_elements: list[dict[str, Any]] = []
             for item_idx, item in enumerate(items):
                 tag = item["tag"]
                 title = item["title"]
                 summary = item["summary"]
+                highlights = item.get("highlights") or []
                 source = item["source"]
                 url = item["url"]
-                md = f"**【{tag}】[{title}]({url})**\n{summary}"
+
+                md_lines = [
+                    f"**`{tag}` [{title}]({url})**",
+                    summary,
+                ]
+                for hl in highlights:
+                    md_lines.append(f"• {hl}")
                 if source:
-                    md += f"  <font color='grey'>— {source}</font>"
-                panel_elements.append({"tag": "markdown", "content": md})
+                    md_lines.append(f"<font color='grey'>来源：{source}</font>")
+
+                panel_elements.append({"tag": "markdown", "content": "\n".join(md_lines)})
                 if item_idx < len(items) - 1:
                     panel_elements.append({"tag": "hr"})
 
+            # 副预览：在折叠标题旁显示第一条标题关键词，一目了然
+            first_preview = items[0]["title"][:18] + ("…" if len(items[0]["title"]) > 18 else "")
             body_elements.append(
                 {
                     "tag": "collapsible_panel",
                     "element_id": f"news_panel_{idx}",
                     "expanded": False,
-                    "background_color": "grey",
+                    "background_color": "default",
                     "direction": "vertical",
-                    "vertical_spacing": "8px",
-                    "padding": "8px 12px 8px 12px",
-                    "border": {"color": "grey", "corner_radius": "6px"},
+                    "vertical_spacing": "10px",
+                    "padding": "10px 14px 10px 14px",
+                    "border": {"color": "grey", "corner_radius": "10px"},
                     "header": {
                         "title": {
                             "tag": "markdown",
-                            "content": f"**{icon} {grp}（{len(items)} 条）**",
+                            "content": f"**{icon} {grp}（{len(items)} 条）**\n<font color='grey'>头条：{first_preview}</font>",
                         },
                         "vertical_align": "center",
-                        "padding": "4px 0px 4px 4px",
+                        "padding": "4px 0px 4px 2px",
                     },
                     "elements": panel_elements,
                 }
@@ -308,7 +351,7 @@ def build_news_feishu_card(
         body_elements.append(
             {
                 "tag": "markdown",
-                "content": "<font color='grey'>☕ 每日早报（非 YouTube 资讯源），后续想增减板块直接告诉我即可。</font>",
+                "content": "<font color='grey'>❄️ 每日冰雪早报 · 07:50 自动送达 | 想增减关注领域随时告诉我</font>",
             }
         )
 
@@ -318,11 +361,22 @@ def build_news_feishu_card(
             "schema": "2.0",
             "config": {"wide_screen_mode": True},
             "header": {
-                "template": "turquoise",
+                "template": "wathet",
                 "title": {
                     "tag": "plain_text",
-                    "content": f"📰 每日精选早报 | {date_str}（共 {total_count} 条）",
+                    "content": f"❄️ ⛷️ 每日深度早报 | {date_str}",
                 },
+                "subtitle": {
+                    "tag": "plain_text",
+                    "content": "AI 科技 · 影视器材 · 曼联动态 · 吉他音乐",
+                },
+                "text_tag_list": [
+                    {
+                        "tag": "text_tag",
+                        "text": {"tag": "plain_text", "content": f"精选 {total_count} 条"},
+                        "color": "blue",
+                    }
+                ],
             },
             "body": {
                 "direction": "vertical",
@@ -357,7 +411,7 @@ def send_feishu_card(webhook_url: str, card_payload: dict[str, Any], secret: str
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="每日精选早报（非 YouTube RSS -> 飞书 2.0 折叠卡片）")
     parser.add_argument("--dry-run", action="store_true", help="演练模式：打印卡片 JSON，不发飞书不写记录")
-    parser.add_argument("--max-per-group", type=int, default=4, help="每个分类最多精选条数（默认 4）")
+    parser.add_argument("--max-per-group", type=int, default=5, help="每个分类最多精选条数（默认 5）")
     return parser.parse_args()
 
 
