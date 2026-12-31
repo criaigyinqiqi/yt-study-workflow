@@ -51,38 +51,41 @@ HISTORY_FILE = BASE_DIR / "data" / "history.json"
 CACHE_DIR = BASE_DIR / "data" / "cache"
 BEIJING_TZ = timezone(timedelta(hours=8))
 
-# 4 大主分类展示顺序与图标
+# 5 大主分类展示顺序与图标
 CATEGORY_GROUPS: list[tuple[str, str]] = [
-    ("AI 与 AI 图视", "🤖"),
-    ("剪辑与调色", "🎨"),
-    ("导演、摄像与灯光", "🎬"),
-    ("数码与科技", "📱"),
+    ("AI 影视与自动化", "🤖"),
+    ("拍摄、布光与导演思维", "🎬"),
+    ("剪辑、调色与声音设计", "🎨"),
+    ("视觉叙事与自媒体创作", "📈"),
+    ("影视器材与科技", "📱"),
 ]
 
 AI_CATEGORY_TO_GROUP: dict[str, str] = {
-    "AI工具": "AI 与 AI 图视",
-    "AI图视": "AI 与 AI 图视",
-    "剪辑调色": "剪辑与调色",
-    "拍摄灯光": "导演、摄像与灯光",
-    "数码科技": "数码与科技",
+    "AI影视": "AI 影视与自动化",
+    "AI工具": "AI 影视与自动化",
+    "AI图视": "AI 影视与自动化",
+    "拍摄灯光": "拍摄、布光与导演思维",
+    "剪辑调色": "剪辑、调色与声音设计",
+    "叙事创作": "视觉叙事与自媒体创作",
+    "器材科技": "影视器材与科技",
+    "数码科技": "影视器材与科技",
 }
 
 DIGEST_SYSTEM_PROMPT = """你是一位严谨的视频精学选片与文字精读整理专家。
-用户只关注以下 6 个垂直领域：
-1. AI 工具与 Agent 工作流
-2. AI 图片与 AI 视频生成
-3. 短视频制作与创意策划
-4. 视频剪辑与达芬奇/PR 调色
-5. 影视制作（导演思维、摄像机、布光、收音、分镜）
-6. 数码器材与前沿科技
+用户关注以下 5 个垂直领域：
+1. AI 影视与自动化（反塑料感 AI 视频/图片、角色与场景一致性、AI 商业片/短剧、AI 编程与 Agent 工作流）
+2. 拍摄、布光与导演思维（不限于商业片，涵盖电影感街拍、人像、纪录片、短片、商业广告、布光、运镜与导演调度）
+3. 剪辑、调色与声音设计（DaVinci Resolve/PR 电影级调色、剪辑节奏、SFX 音效铺底与声音设计）
+4. 视觉叙事与自媒体创作（短片前 3 秒钩子、BTS/POV 幕后叙事、个人创作者表达与涨粉结构）
+5. 影视器材与科技（相机、镜头、灯光、收音与前沿生产力数码科技）
 
-凡是与上述 6 个领域无关的内容（例如评笔、日常生活 Vlog、杂谈开箱、纯娱乐、无干货直播水聊），必须将 is_relevant 设为 false 且 worth_level 设为 "可跳过"。
+凡是与上述 5 个领域无关的内容（例如评笔、日常生活无干货 Vlog、纯娱乐杂谈、无信息量水直播），必须将 is_relevant 设为 false 且 worth_level 设为 "可跳过"。
 
 请根据视频元数据与带时间戳的完整字幕，一次输出严格合法的 JSON 对象（不要输出额外文字或 Markdown 围栏）：
 {
   "is_relevant": true,
   "cn_title": "直击核心的中文学习标题（15~28字，客观专业，严禁夸张营销词）",
-  "category": "AI工具 | AI图视 | 剪辑调色 | 拍摄灯光 | 数码科技 | 综合干货（六选一）",
+  "category": "AI影视 | 拍摄灯光 | 剪辑调色 | 叙事创作 | 器材科技（五选一）",
   "worth_level": "强烈推荐 | 值得一看 | 按需浏览 | 可跳过（四选一）",
   "verdict": "一句话判断是否值得精学，点明核心价值（35字以内）",
   "summary": "3~4 句话的核心内容精读概述，让读者不看视频也能掌握全片核心脉络与结论。",
@@ -791,7 +794,7 @@ def main() -> None:
     lookback_hours = int(os.getenv("LOOKBACK_HOURS", "24"))
     keyword_lookback_days = int(os.getenv("KEYWORD_LOOKBACK_DAYS", "7"))
     keyword_max_results = int(os.getenv("KEYWORD_MAX_RESULTS", "2"))
-    daily_max_videos = args.max_videos or int(os.getenv("DAILY_MAX_VIDEOS", "8"))
+    daily_max_videos = args.max_videos or int(os.getenv("DAILY_MAX_VIDEOS", "10"))
     max_duration_sec = int(os.getenv("MAX_DURATION_SECONDS", "5400"))
     require_transcript = os.getenv("REQUIRE_TRANSCRIPT", "true").strip().lower() == "true"
     notify_on_empty = os.getenv("NOTIFY_ON_EMPTY", "false").strip().lower() == "true"

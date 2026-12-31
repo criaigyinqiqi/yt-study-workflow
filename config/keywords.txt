@@ -1,19 +1,24 @@
-# YouTube 关键词雷达列表（按 [分类] 分组，支持 # 注释）
-# 每日选片会按分类轮询配额，确保每个大类都能均衡收录
+# YouTube 关键词雷达列表（按 5 大 [分类] 分组，支持 # 注释）
+# 每日选片按分类轮询配额，确保每个大类都能均衡收录
 
-[AI 与 AI 图视]
-AI video generation workflow
-ComfyUI image video tutorial
-AI Agent workflow tutorial
+[AI 影视与自动化]
+AI filmmaking consistent character workflow
+AI commercial video generation workflow
+AI Agent coding workflow tutorial
 
-[剪辑与调色]
-DaVinci Resolve color grading tutorial
-video editing storytelling workflow
-
-[导演、摄像与灯光]
+[拍摄、布光与导演思维]
 cinematography lighting breakdown
-filmmaking directing camera techniques
+film directing camera movement storytelling
+filmmaking behind the scenes lighting setup
 
-[数码与科技]
-camera lens gear review
-consumer tech review
+[剪辑、调色与声音设计]
+DaVinci Resolve film color grading
+video editing pacing sound design SFX
+
+[视觉叙事与自媒体创作]
+video storytelling hooks retention
+solo filmmaker YouTube BTS workflow
+
+[影视器材与科技]
+cinema camera lens lighting gear review
+creator tech workflow gear
