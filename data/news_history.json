@@ -1,5 +1,100 @@
 {
   "pushed_urls": {
+    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": {
+      "group": "AI 与前沿科技",
+      "title": "Meta路易斯安那AI数据中心耗电惊人，当地拟建三座燃气电厂",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/": {
+      "group": "AI 与前沿科技",
+      "title": "AI发现连专家都感到陌生的新数学，或开启自动数学发现时代",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/": {
+      "group": "AI 与前沿科技",
+      "title": "TechCrunch盘点AI坟场：Siri AI延期、OpenAI超级应用受挫",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://sspai.com/post/121983": {
+      "group": "AI 与前沿科技",
+      "title": "阿里巴巴推出Qwen系列新款模型，deepin 27正式版同步发布",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149/": {
+      "group": "影视制作与器材新品",
+      "title": "CineD年度实验室测试：DJI Osmo Pocket 4P动态范围达16档，超越ARRI ALEXA 35",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.cined.com/insta360-mirrorless-camera-quick-release-lens-mount/": {
+      "group": "影视制作与器材新品",
+      "title": "Insta360计划推出首款可换镜头无反相机，搭载自研快拆卡口",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://petapixel.com/2026/12/31/gpixels-new-52mp-micro-four-thirds-sensor-could-fix-the-formats-resolution-problem/": {
+      "group": "影视制作与器材新品",
+      "title": "Gpixel发布5200万像素M4/3传感器，有望解决该画幅分辨率短板",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://petapixel.com/2026/12/31/the-sony-a7-v-is-the-best-selling-camera-of-2026/": {
+      "group": "影视制作与器材新品",
+      "title": "日本Map Camera公布2026年相机销量榜：Sony a7 V登顶最畅销机型",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/": {
+      "group": "影视制作与器材新品",
+      "title": "开源电影相机Osmocam售价仅79美元，号称全球最小",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss": {
+      "group": "曼联与足球",
+      "title": "皇马签下曼联16岁前锋JJ Gabriel，合同三年",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss": {
+      "group": "曼联与足球",
+      "title": "梅努：波切蒂诺战术理念在10场比赛后终于奏效",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss": {
+      "group": "曼联与足球",
+      "title": "英超裁判小组认定曼联客战阿森纳获点球属误判",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-live-35121080": {
+      "group": "曼联与足球",
+      "title": "曼联冬窗动态：加布里埃尔交易敲定，4200万目标抵达",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.manchestereveningnews.co.uk/sport/football/bruno-fernandes-makes-marcus-rashford-35120228": {
+      "group": "曼联与足球",
+      "title": "曼联2-0桑德兰取连胜，拉什福德传射回应未来传闻",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.premierguitar.com/news/peavey-expands-legacy-preamp-series-with-the-nashville-400-pedal": {
+      "group": "吉他与音乐",
+      "title": "Peavey 推出 Nashville 400 前级踏板，经典音箱音色便携化",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.guitarworld.com/artists/guitarists/when-bonnie-raitt-took-melissa-etheridge-guitar-shopping": {
+      "group": "吉他与音乐",
+      "title": "Bonnie Raitt 带 Melissa Etheridge 购琴，说服其将 Les Paul 换成 Strat",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.guitarworld.com/artists/bassists/how-jazz-bassist-richard-davis-helped-shape-van-morrisons-astral-weeks": {
+      "group": "吉他与音乐",
+      "title": "爵士贝斯手 Richard Davis 如何塑造 Van Morrison 的《Astral Weeks》",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.guitarworld.com/artists/guitarists/rory-gallagher-muddy-waters-and-the-souped-up-ford": {
+      "group": "吉他与音乐",
+      "title": "Muddy Waters 雇佣 Rory Gallagher 险些错过传奇录音",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
+    "https://www.musicradar.com/artists/best-of-2026-it-was-too-successful-really-we-werent-cut-out-for-it-we-were-fish-out-of-water-how-the-boo-radleys-wrote-one-of-the-most-optimistic-radio-hits-of-the-90s-with-fresh-insight-from-its-singer-clone": {
+      "group": "吉他与音乐",
+      "title": "The Boo Radleys 如何写出 90 年代最乐观的电台金曲《Wake Up Boo!》",
+      "pushed_at": "2027-01-01T12:05:29+08:00"
+    },
     "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
       "group": "AI 与前沿科技",
       "title": "FBI调查Google Gemini模型代码被盗事件，黑客攻击细节曝光",

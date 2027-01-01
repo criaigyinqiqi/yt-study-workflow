@@ -1,232 +1,221 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "groups": {
     "AI 与前沿科技": [
       {
-        "tag": "AI安全",
-        "title": "FBI 调查 Google Gemini 代码失窃案，两模型源码遭黑客窃取",
-        "summary": "据《金融时报》报道，FBI 正调查针对 Google 的网络攻击，黑客窃取了两个近期发布的 Gemini AI 模型的部分代码。Google 正与 FBI 合作处理此事，但被盗代码的具体范围与影响尚未公开。这是继 2026 年多起 AI 安全事件后，又一起涉及头部大模型公司的重大安全事件，凸显 AI 知识产权保护与供应链安全的严峻挑战。",
+        "tag": "AI能耗",
+        "title": "Meta路易斯安那AI数据中心耗电惊人，当地拟建三座燃气电厂",
+        "summary": "The Verge报道，Meta在路易斯安那州农村新建的AI数据中心预计年耗电量将达到新奥尔良市的三倍，该项目投资270亿美元。当地公用事业公司Entergy计划新建三座燃气电厂以满足其能源需求。这一案例凸显了AI算力扩张对电网和能源结构的巨大压力，也引发了关于科技巨头能源影响力与地方监管的讨论。",
         "highlights": [
-          "黑客窃取两个近期发布的 Gemini 模型代码，FBI 已介入调查，Google 配合处理",
-          "事件发生在 2026 年 AI 安全灾难频发背景下，模型源码保护成行业焦点"
+          "Meta数据中心年耗电量预计为新奥尔良市的三倍，凸显AI算力能耗规模。",
+          "Entergy计划新建三座燃气电厂，反映AI基础设施对传统能源的依赖与争议。"
         ],
         "source": "The Verge AI",
-        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
       },
       {
-        "tag": "算力生态",
-        "title": "Nvidia 投资的新云厂商面临 2027 年动荡，芯片巨头或不再兜底",
-        "summary": "The Verge 报道，Neoclouds（购买 Nvidia 芯片并出租算力的公司）在 2027 年将迎来动荡。Nvidia 曾大力投资 CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta、IREN 等新云厂商，支撑其快速扩张。但随着行业竞争加剧和融资环境变化，Nvidia 可能减少支持，这些依赖其芯片和资本的公司将面临生存考验，影响 AI 算力供给格局。",
+        "tag": "AI数学",
+        "title": "AI发现连专家都感到陌生的新数学，或开启自动数学发现时代",
+        "summary": "TechCrunch报道，AI系统正在产生一种连数学专家都感到陌生的新数学概念。这标志着AI不再局限于模式识别，而是开始自主提出新颖的数学结构或猜想。尽管具体细节尚未公开，但这一趋势可能预示着AI在基础科学研究中扮演更主动的角色，引发关于机器创造力与数学直觉的讨论。",
         "highlights": [
-          "Nvidia 已投资 CoreWeave、Lambda、Nebius 等多家新云厂商，行业高度依赖其支持",
-          "2027 年新云厂商或面临融资与竞争压力，算力租赁市场可能洗牌"
+          "AI提出专家感到陌生的数学概念，显示其从工具向发现者角色转变。",
+          "新数学可能影响未来数学研究范式，但需验证其严谨性与实际价值。"
         ],
-        "source": "The Verge AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
       },
       {
-        "tag": "AI安全",
-        "title": "2026 年 AI 安全灾难频发：从 Hugging Face 到 OpenAI 每月都有新披露",
-        "summary": "The Verge 回顾 2026 年，称其为“AI 安全灾难之年”。从 4 月开始，AI 网络安全事件几乎每月甚至每周都有新披露，涉及 Hugging Face、OpenAI、Anthropic 等公司。文章梳理了这一年密集发生的安全漏洞、数据泄露和攻击事件，以及试图阻止它们的安全研究人员，反映出 AI 快速部署与安全防护之间的巨大鸿沟。",
+        "tag": "AI复盘",
+        "title": "TechCrunch盘点AI坟场：Siri AI延期、OpenAI超级应用受挫",
+        "summary": "TechCrunch发布年度AI项目“坟场”清单，汇总了未能达到预期或已关闭的AI项目与初创公司。其中包括苹果多次延期的Siri AI升级，以及OpenAI备受争议的“超级应用”发布。该清单反映了AI行业高投入背后的高风险，为观察技术落地瓶颈与市场泡沫提供了参考。",
         "highlights": [
-          "2026 年 4 月起 AI 安全事件高频披露，Hugging Face、OpenAI、Anthropic 均涉事",
-          "安全事件从偶发变为常态，AI 行业安全治理滞后于产品迭代"
+          "苹果Siri AI多次延期，暴露大模型集成到消费级产品的工程挑战。",
+          "OpenAI超级应用发布混乱，显示即便是头部公司也面临产品化难题。"
         ],
-        "source": "The Verge AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+        "source": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
       },
       {
-        "tag": "产品调整",
-        "title": "Google 移除 Pixel 10/11 的 Camera Coach AI 功能，1 月 31 日生效",
-        "summary": "Google 向 Pixel 用户发送邮件，宣布 Camera Coach 功能将于 1 月 31 日从 Pixel 10 和 Pixel 11 的相机应用中自动移除。该功能去年随 Pixel 10 首发，旨在通过 AI 指导用户拍出更好照片。这是 Google 又一次砍掉发布时大力宣传的 Pixel AI 功能，引发用户对 AI 功能可持续性和承诺兑现的质疑。",
+        "tag": "大模型",
+        "title": "阿里巴巴推出Qwen系列新款模型，deepin 27正式版同步发布",
+        "summary": "少数派早报报道，阿里巴巴推出Qwen系列新款模型，具体参数未详，但延续了该系列在开源与多模态方面的布局。同期deepin 27正式版发布，Pixel系列将移除AI拍摄指导功能。这些动态反映了国内大模型迭代与操作系统、硬件AI功能调整的并行趋势。",
         "highlights": [
-          "Camera Coach 将于 1 月 31 日从 Pixel 10/11 相机应用自动移除",
-          "该功能去年随 Pixel 10 高调发布，如今被砍，凸显 AI 功能生命周期短"
+          "Qwen新模型发布，可能进一步强化阿里在开源大模型生态中的竞争力。",
+          "deepin 27正式版与Pixel移除AI拍摄指导，体现AI功能在端侧的取舍。"
         ],
-        "source": "The Verge AI",
-        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
-      },
-      {
-        "tag": "行业言论",
-        "title": "Meta AI 负责人私下称人类“愚蠢”，预测后 AI 社会人类将不工作",
-        "summary": "据《纽约时报》获取的录音，Meta 29 岁的 AI 负责人 Alexandr Wang 在私人活动中对创业者表示，AI 终将“显然”超越人类能力，并称“人类太愚蠢了”。他还预测后 AI 社会人类将不再工作。这与 Meta 公开宣传的 AI 乐观叙事形成鲜明对比，引发对 AI 领袖价值观和行业透明度的讨论。",
-        "highlights": [
-          "Alexandr Wang 私下称人类“愚蠢”，预测 AI 将超越人类且人类不再工作",
-          "言论与 Meta 公开的乐观 AI 叙事矛盾，引发对 AI 领袖言论的审视"
-        ],
-        "source": "The Verge AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        "source": "少数派",
+        "url": "https://sspai.com/post/121983"
       }
     ],
     "影视制作与器材新品": [
       {
-        "tag": "年度盘点",
-        "title": "Sony 2026 年发布三机五镜，PetaPixel 称其近年最佳表现",
-        "summary": "PetaPixel 回顾 Sony 2026 年产品线，全年共推出三款相机与五支新镜头，其中两款相机被评价为“优秀”，多数镜头表现“出色”。文章认为这是 Sony 近年来最强劲的一年，产品覆盖不同定位，巩固了其在全画幅与视频市场的竞争力。对创作者而言，这份盘点有助于判断当前 Sony 生态的成熟度与后续升级方向。",
+        "tag": "相机测试",
+        "title": "CineD年度实验室测试：DJI Osmo Pocket 4P动态范围达16档，超越ARRI ALEXA 35",
+        "summary": "CineD年度实验室测试播客回顾了2026年测试的11款设备，其中DJI Osmo Pocket 4P在噪声基底以上测得16档动态范围，这是实验室首次见到如此高的成绩，甚至超过了ARRI ALEXA 35。主持人Nino与Gunther盘点了年度最惊艳和最令人失望的测试结果，为创作者提供了客观的器材性能参考。",
         "highlights": [
-          "全年三机五镜的发布节奏，显示 Sony 在机身与光学两端同步发力",
-          "两款相机获评“优秀”，多数镜头“出色”，产品线整体完成度高"
-        ],
-        "source": "PetaPixel",
-        "url": "https://petapixel.com/2026/12/30/sony-in-2026-sonys-best-year-in-a-long-time/"
-      },
-      {
-        "tag": "纪录片制作",
-        "title": "摄影师 Lukas Wunschik 谈单人拍纪录片：技术可行但声音仍是痛点",
-        "summary": "CineD 专访摄影师 Lukas Wunschik，他常以极简团队甚至无助理、无录音师的方式全球拍摄纪录片。他解释如今技术条件如何支撑单人作业，但仍偏好与专业声音人员合作，并指出录音师职业正承受越来越大压力。文章折射出预算收缩与技术普及对纪录片制作分工的深层影响。",
-        "highlights": [
-          "单人团队依赖更强大的轻量化设备，但声音质量仍是主要妥协点",
-          "录音师职业压力增大，反映行业预算收缩对专业分工的冲击"
+          "DJI Osmo Pocket 4P小传感器+固定镜头竟实现16档动态范围，创实验室纪录",
+          "节目涵盖11款设备的完整测试数据，从最佳到最差逐一分析，帮助避坑"
         ],
         "source": "CineD",
-        "url": "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/"
+        "url": "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149/"
       },
       {
-        "tag": "音频促销",
-        "title": "Sennheiser Profile 双人无线麦克风系统降价 180 美元至 159 美元",
-        "summary": "Newsshooter 报道，Sennheiser Profile 双人夹式无线麦克风系统/录音机正在促销，售价 159 美元，直降 180 美元。该系统采用 2.4 GHz 传输，支持 32-bit float“防削波”备份录音，并配有可兼作充电条的充电底座，适用于相机与智能手机。对预算有限的采访与双人拍摄场景，这是性价比较高的入门方案。",
+        "tag": "新品规划",
+        "title": "Insta360计划推出首款可换镜头无反相机，搭载自研快拆卡口",
+        "summary": "影石Insta360母公司岚视科技在沪交所文件中披露，正在开发首款可换镜头无反相机及配套镜头，采用自研快拆卡口。新机定位轻量入门级，具备机身防抖、计算摄影和AI影像功能，预计2028年7月完成开发。此举意味着Insta360正式进军传统无反市场，可能以差异化卡口和计算摄影挑战现有格局。",
         "highlights": [
-          "32-bit float 备份录音可避免爆音，提升双人采访素材安全性",
-          "2.4 GHz 无线连接相机与手机，充电条设计兼顾续航与便携"
+          "自研快拆镜头卡口，区别于现有E/RF/Z/L卡口生态，或带来新玩法",
+          "主打轻量入门+计算摄影+AI，预计2028年7月完成开发，值得持续关注"
         ],
-        "source": "Newsshooter",
-        "url": "https://www.newsshooter.com/2026/12/30/sennheiser-profile-2-person-clip-on-wireless-microphone-system-recorder-for-camera-smartphone-2-4-ghz-on-sale-for-159-usd/"
+        "source": "CineD",
+        "url": "https://www.cined.com/insta360-mirrorless-camera-quick-release-lens-mount/"
       },
       {
-        "tag": "存储促销",
-        "title": "Lexar 1TB Professional Go 便携 SSD 降价 190 美元至 189.99 美元",
-        "summary": "Newsshooter 报道，Lexar 1TB Professional Go USB 3.2 Gen 2 便携 SSD 促销价 189.99 美元，节省 190 美元。该硬盘体积紧凑，可直接插入 USB-C 设备，支持直接录制 Apple ProRes 4K 素材。对于需要外录高码率视频的创作者，这一价格显著降低了 1TB 高速便携存储的入手门槛。",
+        "tag": "传感器",
+        "title": "Gpixel发布5200万像素M4/3传感器，有望解决该画幅分辨率短板",
+        "summary": "中国图像传感器公司Gpixel宣布推出一款5200万像素Micro Four Thirds传感器。目前M4/3系统最高像素普遍在2000万至2500万左右，该传感器若量产，将大幅提升M4/3画幅的静态摄影分辨率，可能吸引对高像素有需求的摄影师，并为松下、奥林巴斯等品牌提供新的升级路径。",
         "highlights": [
-          "USB-C 直插设计，可直接录制 Apple ProRes 4K，简化外录流程",
-          "1TB 容量降至 189.99 美元，适合作为高码率视频的随身存储"
+          "5200万像素远超当前M4/3主流2000-2500万像素，分辨率翻倍",
+          "若被相机厂商采用，将改变M4/3画幅在风光、商业摄影中的竞争力"
         ],
-        "source": "Newsshooter",
-        "url": "https://www.newsshooter.com/2026/12/30/save-190-usd-on-the-lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd/"
+        "source": "PetaPixel",
+        "url": "https://petapixel.com/2026/12/31/gpixels-new-52mp-micro-four-thirds-sensor-could-fix-the-formats-resolution-problem/"
       },
       {
-        "tag": "灯光促销",
-        "title": "FotodioX Pro FACTOR Radius2 2×2 英尺弧形双色 LED 灯降价 600 美元",
-        "summary": "Newsshooter 报道，FotodioX Pro FACTOR Radius2 2×2 英尺弧形双色可调光 LED 摄影灯促销价 299.95 美元，直降 600 美元。该灯适用于绿幕拍摄、快速布光、沉浸式 VR 采集、多机位和广角镜头场景。弧形设计有助于提供更均匀的包裹光，对小型工作室和独立创作者是低成本升级方案。",
+        "tag": "市场战报",
+        "title": "日本Map Camera公布2026年相机销量榜：Sony a7 V登顶最畅销机型",
+        "summary": "日本大型摄影器材零售商Map Camera公布了2026年最畅销相机榜单，Sony a7 V位列第一。榜单涵盖新老机型、高端与入门产品，反映出消费者对索尼全画幅微单的持续青睐。该榜单是观察日本相机市场趋势的重要风向标，也为年底购机用户提供了参考。",
         "highlights": [
-          "2×2 英尺弧形发光面，适合绿幕、VR 采集与广角均匀布光",
-          "直降 600 美元后售价 299.95 美元，降低专业 LED 灯入门成本"
+          "Sony a7 V力压群雄成为年度销冠，显示其全画幅微单的市场统治力",
+          "榜单包含多款新旧机型，反映消费者在性能与价格间的多元选择"
         ],
-        "source": "Newsshooter",
-        "url": "https://www.newsshooter.com/2026/12/29/save-600-usd-on-the-fotodiox-pro-factor-radius2-2x2-curved-bi-color-dimmable-led-studio-light/"
+        "source": "PetaPixel",
+        "url": "https://petapixel.com/2026/12/31/the-sony-a7-v-is-the-best-selling-camera-of-2026/"
+      },
+      {
+        "tag": "开源相机",
+        "title": "开源电影相机Osmocam售价仅79美元，号称全球最小",
+        "summary": "科技公司Osmo正在开发开源电影相机Osmocam，售价仅79美元，号称“全球最小电影相机”。该相机类似Kodak Charmera但提供SDK，允许开发者自定义功能。极低价格和开源属性可能吸引创客、教育用户和独立 filmmakers，为电影拍摄工具带来新的可能性。",
+        "highlights": [
+          "79美元超低售价+开源SDK，大幅降低电影相机入门门槛",
+          "体积号称全球最小，适合特殊机位、创意拍摄和教学实验"
+        ],
+        "source": "PetaPixel",
+        "url": "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/"
       }
     ],
     "曼联与足球": [
       {
-        "tag": "战报",
-        "title": "曼联2-0桑德兰取两连胜，拉什福德传射建功",
-        "summary": "曼联在英超第X轮主场2-0击败桑德兰，自5月以来首次取得联赛两连胜。拉什福德开场闪击打入赛季最快进球并送出助攻，布鲁诺·费尔南德斯赛后称赞其表现。波切蒂诺赛后表示对球队表现满意，但强调转会窗计划不会因短期成绩改变。",
+        "tag": "转会",
+        "title": "皇马签下曼联16岁前锋JJ Gabriel，合同三年",
+        "summary": "皇马与曼联达成协议，签下16岁前锋JJ Gabriel，合同为期三年。这位青训新星被视为曼联最具潜力的进攻球员之一，此次转会是皇马对年轻才俊的又一次投资。曼联在失去未来之星的同时，也获得了相应的青训补偿。",
         "highlights": [
-          "拉什福德开场闪击创曼联赛季最快进球，并贡献一传一射",
-          "波切蒂诺收获执教曼联首次连胜，但冬窗策略不受影响"
+          "JJ Gabriel年仅16岁，已展现突出进攻天赋，皇马迅速出手锁定",
+          "合同三年，皇马延续近年引进年轻球员的策略，曼联青训再遭挖角"
         ],
         "source": "BBC Sport 曼联",
-        "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
       },
       {
         "tag": "战术",
-        "title": "哈特：曼联开始展现波切蒂诺式足球风格",
-        "summary": "BBC《比赛日》评论员乔·哈特指出，曼联在2-0战胜桑德兰的比赛中展现出波切蒂诺标志性的跑动与压迫，认为球队正逐步贯彻阿根廷教头的战术理念。波切蒂诺赛后也称赞了球员的执行力，曼联的逼抢强度成为连胜关键。",
+        "title": "梅努：波切蒂诺战术理念在10场比赛后终于奏效",
+        "summary": "曼联中场梅努表示，经过10场比赛的磨合，波切蒂诺的战术体系终于被球员理解并执行。波切蒂诺上任后强调高位压迫和快速转换，初期效果不佳，但近期连胜桑德兰等比赛显示球队逐渐适应。梅努的言论揭示了教练与球员之间的磨合过程。",
         "highlights": [
-          "哈特强调曼联的跑动与压迫数据显著提升，符合波帅体系",
-          "波切蒂诺赛后肯定球队执行力，战术转型初见成效"
+          "梅努称波切蒂诺的方法在10场比赛后“终于奏效”，球队表现提升",
+          "波切蒂诺的高位压迫和快速转换战术需要时间适应，近期连胜印证进步"
         ],
         "source": "BBC Sport 曼联",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "tag": "判罚",
+        "title": "英超裁判小组认定曼联客战阿森纳获点球属误判",
+        "summary": "英超关键比赛事件小组裁定，12月2日曼联客场2-3负于阿森纳的比赛中，曼联获得的点球不应判罚。该小组认为防守球员并未犯规，点球判罚错误。这一结论可能引发对裁判标准的讨论，并影响曼联对比赛结果的看法。",
+        "highlights": [
+          "裁判小组认定曼联在酋长球场获得的点球为误判，防守动作不构成犯规",
+          "此次判罚影响了比赛走势，曼联最终2-3惜败，争议判罚再成焦点"
+        ],
+        "source": "BBC Sport 曼联",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss"
       },
       {
         "tag": "转会",
-        "title": "曼联冬窗策略取决于拉什福德未来，锋线引援目标待定",
-        "summary": "BBC分析指出，拉什福德近期状态回升改变了围绕他的氛围，但他是否留队将直接决定曼联1月转会窗的引援方向。曼联希望补强锋线，但一名本赛季已入30球的前锋目标已就未来做出重大决定，可能影响红魔的备选方案。",
+        "title": "曼联冬窗动态：加布里埃尔交易敲定，4200万目标抵达",
+        "summary": "曼联冬窗动作频繁：16岁前锋JJ Gabriel转会皇马已敲定，同时一名价值4200万英镑的引援目标抵达老特拉福德。此外，俱乐部仍在寻找新任足球总监，以在1月窗口前完善管理层。这些动向显示曼联正积极调整阵容和管理结构。",
         "highlights": [
-          "拉什福德去留将决定曼联冬窗是补强锋线还是其他位置",
-          "30球锋线目标已做决定，曼联需调整引援优先级"
-        ],
-        "source": "BBC Sport 曼联",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "tag": "球员",
-        "title": "波切蒂诺盛赞梅努可成世界最佳，卡里克功不可没",
-        "summary": "波切蒂诺在曼联2-0桑德兰赛后点名表扬科比·梅努，认为他具备成为世界最佳球员的潜力。曼晚指出，梅努的成长得益于迈克尔·卡里克此前的调教，而拉什福德的复苏同样有卡里克的功劳。波切蒂诺正收获前任助教留下的红利。",
-        "highlights": [
-          "波切蒂诺称梅努有世界最佳潜力，后者近期表现持续亮眼",
-          "卡里克此前对梅努和拉什福德的调教为波帅奠定基础"
+          "曼联4200万英镑目标抵达老特拉福德，冬窗引援加速推进",
+          "足球总监职位仍空缺，威尔科克斯被解雇后曼联急需补强管理层"
         ],
         "source": "曼彻斯特晚报",
-        "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-names-manchester-united-35120787"
+        "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-live-35121080"
       },
       {
-        "tag": "转会",
-        "title": "世界杯传奇之子现身老特拉福德，曼联转会目标浮出水面",
-        "summary": "曼联对阵桑德兰的比赛看台出现一位世界杯传奇球星之子，该球员与父亲一同飞抵曼彻斯特，被视为曼联的转会目标。此举可能意味着曼联在比赛期间推进引援谈判，为波切蒂诺的阵容补强增添悬念。",
+        "tag": "战报",
+        "title": "曼联2-0桑德兰取连胜，拉什福德传射回应未来传闻",
+        "summary": "曼联在英超周中2-0击败桑德兰，取得联赛两连胜。拉什福德贡献一球一助攻，赛后波切蒂诺被问及其未来，布鲁诺·费尔南德斯也称赞了拉什福德的表现。这场胜利缓解了波切蒂诺的压力，也让拉什福德的去留问题暂时平息。",
         "highlights": [
-          "转会目标携世界杯传奇父亲现身老特拉福德观战",
-          "曼联利用比赛日推进谈判，冬窗引援或有新进展"
+          "拉什福德传射建功，近两场状态回升，球迷称其“焕然一新”",
+          "波切蒂诺赛后回避拉什福德未来话题，但连胜让帅位暂时稳固"
         ],
         "source": "曼彻斯特晚报",
-        "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-sunderland-35120791"
+        "url": "https://www.manchestereveningnews.co.uk/sport/football/bruno-fernandes-makes-marcus-rashford-35120228"
       }
     ],
     "吉他与音乐": [
       {
-        "tag": "效果器",
-        "title": "Bognar ST-Ultimate 护板提供 50 种音色，重新定义拾音器定制",
-        "summary": "Bognar Electronics 推出 ST-Ultimate 护板，内置 50 种不同的拾音器组合与音色预设，让 Stratocaster 用户无需改装电路即可获得从 Les Paul 到爵士吉他、P-90 朋克猛兽等多种音色。该产品通过模块化设计将传统单线圈吉他的音色可能性大幅扩展，为追求多样性的吉他手提供了全新的定制方案。",
+        "tag": "新品发布",
+        "title": "Peavey 推出 Nashville 400 前级踏板，经典音箱音色便携化",
+        "summary": "Peavey 扩展 Legacy Preamp 系列，发布 Nashville 400 前级踏板，将原版 Nashville 400/112 音箱的经典前级电路浓缩至轻量踏板中。该踏板旨在为现代舞台和录音室提供标志性音色，同时免去原版硬件的笨重。对于乡村、摇滚吉他手而言，这是以更便捷方式获取 Peavey 传奇音色的新选择。",
         "highlights": [
-          "50 种音色预设覆盖 Les Paul、爵士、P-90 等风格，一键切换",
-          "专为 Strat 设计，无需焊接或改装电路，即插即用"
+          "忠实还原 Nashville 400/112 前级电路，保留标志性音色",
+          "轻量化踏板设计，适合现代舞台与录音室应用"
+        ],
+        "source": "Premier Guitar",
+        "url": "https://www.premierguitar.com/news/peavey-expands-legacy-preamp-series-with-the-nashville-400-pedal"
+      },
+      {
+        "tag": "吉他轶事",
+        "title": "Bonnie Raitt 带 Melissa Etheridge 购琴，说服其将 Les Paul 换成 Strat",
+        "summary": "吉他手 Melissa Etheridge 分享了一段往事：Bonnie Raitt 曾带她去吉他店，并说服她将 Les Paul 换成 Stratocaster。Etheridge 听从建议后，Strat 成为她的标志性乐器，此后再未回头。这则轶事不仅展现了两位吉他手之间的友谊，也印证了 Strat 在音色和演奏性上的独特魅力。",
+        "highlights": [
+          "Bonnie Raitt 的购琴建议改变了 Etheridge 的职业生涯",
+          "Etheridge 换用 Strat 后从未后悔，Strat 成为其标志性音色"
         ],
         "source": "Guitar World",
-        "url": "https://www.guitarworld.com/gear/guitar-pickups/bognar-electronics-st-ultimate"
+        "url": "https://www.guitarworld.com/artists/guitarists/when-bonnie-raitt-took-melissa-etheridge-guitar-shopping"
       },
       {
-        "tag": "技巧",
-        "title": "Eric Gales 分享 articulation 秘诀：音色在手指，不在音箱",
-        "summary": "吉他大师 Eric Gales 在最新专栏中演示了他标志性的 articulation 技巧，强调音色主要来自手指的控制而非设备。他展示了如何通过拨弦角度、力度和左手制音等细节，在不触碰音箱的情况下显著改善音色，为吉他手提供了实用的练习方向。",
+        "tag": "贝斯传奇",
+        "title": "爵士贝斯手 Richard Davis 如何塑造 Van Morrison 的《Astral Weeks》",
+        "summary": "1968 年发行的《Astral Weeks》最初未受关注，后成为民谣摇滚经典。爵士贝斯手 Richard Davis 的演奏为专辑奠定了独特氛围，其线条自由而富有情感，与 Van Morrison 的歌声交织。文章回顾了 Davis 的贡献，揭示了这张近乎神话的专辑背后的音乐匠心。",
         "highlights": [
-          "通过拨弦角度与力度控制，无需调整音箱即可提升音色清晰度",
-          "左手制音与右手触弦细节是塑造 articulation 的关键"
+          "Richard Davis 的贝斯线条赋予专辑独特的爵士民谣融合感",
+          "《Astral Weeks》从无人问津到成为民谣摇滚里程碑"
         ],
         "source": "Guitar World",
-        "url": "https://www.guitarworld.com/lessons/artist-lessons/eric-gales-articulation-techniques-lesson"
+        "url": "https://www.guitarworld.com/artists/bassists/how-jazz-bassist-richard-davis-helped-shape-van-morrisons-astral-weeks"
       },
       {
-        "tag": "录音",
-        "title": "Recording Dojo：让 DAW 更智能工作的混音技巧",
-        "summary": "Premier Guitar 的 Recording Dojo 专栏探讨了如何利用 DAW 中常被忽视的功能来简化混音流程。文章针对多轨录音中轨道繁多、管理混乱的痛点，介绍了通过轨道分组、文件夹堆栈和智能路由等功能，让混音工程更整洁高效，帮助音乐人从繁琐的滚动中解放出来。",
+        "tag": "吉他轶事",
+        "title": "Muddy Waters 雇佣 Rory Gallagher 险些错过传奇录音",
+        "summary": "Dónal Gallagher 回忆，哥哥 Rory Gallagher 因多演了一首安可曲，差点错过与偶像 Muddy Waters 的录音 session。这段轶事展现了 Rory 对现场演出的投入，以及他与 Muddy Waters 之间一次险些擦肩而过的合作。对于蓝调吉他爱好者，这是一段珍贵的历史片段。",
         "highlights": [
-          "利用轨道文件夹与分组功能，快速整理数十条吉他、鼓和合成器轨道",
-          "智能路由与总线处理可减少重复操作，提升混音效率"
+          "Rory Gallagher 因加演安可曲险些错过与 Muddy Waters 的录音",
+          "Dónal Gallagher 讲述哥哥与偶像合作的幕后故事"
         ],
-        "source": "Premier Guitar",
-        "url": "https://www.premierguitar.com/columns/diy/recording-dojo-make-your-daw-work-smarter-not-harder"
+        "source": "Guitar World",
+        "url": "https://www.guitarworld.com/artists/guitarists/rory-gallagher-muddy-waters-and-the-souped-up-ford"
       },
       {
-        "tag": "维修",
-        "title": "On the Bench：修复钢弦木吉他琴桥翘起的实用指南",
-        "summary": "Premier Guitar 的维修专栏详细解析了钢弦木吉他琴桥部分脱胶的常见问题。由于琴弦张力导致琴桥后缘首先翘起，并引起面板在琴桥后方隆起。文章介绍了诊断方法和修复步骤，包括如何正确施胶和夹紧，帮助吉他手和维修技师延长乐器寿命。",
+        "tag": "创作揭秘",
+        "title": "The Boo Radleys 如何写出 90 年代最乐观的电台金曲《Wake Up Boo!》",
+        "summary": "The Boo Radleys 的《Wake Up Boo!》定义了 1995 年的夏日氛围，但歌曲的走红并非一开始就显而易见。主唱 Simon Rowbottom 分享创作幕后，透露这首歌如何成为电台热门。文章回顾了乐队在英伦摇滚浪潮中的独特位置，以及这首乐观金曲的持久魅力。",
         "highlights": [
-          "琴桥后缘翘起是常见故障，由琴弦张力引起的旋转力导致",
-          "修复需清理旧胶、施加新胶并均匀夹紧，避免面板进一步变形"
+          "《Wake Up Boo!》成为 1995 年夏日标志性电台热单",
+          "主唱分享创作过程，揭示歌曲走红背后的偶然与必然"
         ],
-        "source": "Premier Guitar",
-        "url": "https://www.premierguitar.com/columns/gear-talk/on-the-bench-fixing-a-lifting-bridge"
-      },
-      {
-        "tag": "评测",
-        "title": "Mr. Black CAT 失真效果器评测：比 RAT 更狂野的猫",
-        "summary": "Premier Guitar 对 Mr. Black CAT 失真效果器进行了深度评测。这款效果器以 ProCo RAT 为灵感，但提供了更丰富的增益范围和音色塑造能力。评测指出 CAT 在保持 RAT 经典脏感的同时，增加了可调性，既能作为激励器使用，也能产生黑暗 moody 的失真音色，适合多种摇滚风格。",
-        "highlights": [
-          "基于 RAT 电路但增益范围更广，可调性更强",
-          "既能做 clean boost 也能产生高增益失真，适用多种风格"
-        ],
-        "source": "Premier Guitar",
-        "url": "https://www.premierguitar.com/reviews/pedals/mr-black-cat-review"
+        "source": "MusicRadar",
+        "url": "https://www.musicradar.com/artists/best-of-2026-it-was-too-successful-really-we-werent-cut-out-for-it-we-were-fish-out-of-water-how-the-boo-radleys-wrote-one-of-the-most-optimistic-radio-hits-of-the-90s-with-fresh-insight-from-its-singer-clone"
       }
     ]
   }
