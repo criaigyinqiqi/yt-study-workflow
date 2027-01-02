@@ -1,58 +1,58 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "photos": [
     {
       "kind": "photo",
-      "source": "Boooooom",
-      "orig_title": "“Shapes of Shadows” by Photographer Zihan Avenrood",
-      "url": "https://www.booooooom.com/2026/12/16/shapes-of-shadows-by-photographer-zihan-avenrood/",
-      "image_url": "https://cdn.booooooom.com/wp-content/uploads/2026/11/Avenrood1.jpg",
-      "title": "阴影几何：Zihan Avenrood 的光影雕塑",
+      "source": "Colossal",
+      "orig_title": "Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings",
+      "url": "https://www.thisiscolossal.com/2026/12/zhongwen-hu-walking-meditation-taoist-landscape-paintings/",
+      "image_url": "./assets/aesthetic/2027-01-02_photo1.jpg",
+      "title": "胡中文：在梦游般的山水里练习自我清空",
       "style_tags": [
-        "极简几何",
-        "高反差光影",
-        "建筑感"
+        "冥想式风景",
+        "东方留白",
+        "柔焦空气感"
       ],
-      "mood_palette": "冷灰基调中切割出锐利光块，情绪克制而神秘，带有雕塑般的静默感。",
-      "composition_and_light": "构图以硬朗的几何线条分割画面，利用建筑结构形成负空间与前景遮挡，机位多采用低角度或垂直俯拍强化形式感。光源为单一硬光，从侧上方切入，制造出锐利明暗交界线与深重阴影，明暗反差极大，阴影本身成为主体。",
-      "color_and_rhythm": "色彩极度克制，近乎单色，以冷灰、深黑与高光白为主，饱和度压至最低。质感上保留细腻的胶片颗粒与微反差，高光不死白，暗部有层次，整体调色偏向低饱和冷调，强调光影的纯粹性而非色彩叙事。",
-      "takeaway": "下次拍建筑或静物时，用单一硬光侧打，让阴影占据画面一半，压暗环境光，只保留光块与阴影的几何对话。"
+      "mood_palette": "低饱和青灰与雾白交织，像晨雾未散时的山径，情绪安静到近乎失重。",
+      "composition_and_light": "画面以大面积负空间托举山体与树影，机位平视、视线沿蜿蜒小径深入，前景枝叶作虚化遮挡制造纵深。光从画面上方漫射而下，无明确硬光源，明暗反差被压到极低，山脊与云雾的边界靠微弱的色温差而非亮度差来分离。",
+      "color_and_rhythm": "色彩策略是“去色而不去温”：青灰、米白、淡赭构成主调，饱和度控制在极低区间，但保留纸面般的暖底。微反差被刻意柔化，边缘有轻微晕散，类似长焦加柔光镜或后期降低清晰度，节奏缓慢，视线被引导着“走”而非“看”。",
+      "takeaway": "拍山景或城市远景时，用长焦压缩空间、前景虚化遮挡，并把高光压到接近中灰，让层次靠色温而非亮度分离。"
     },
     {
       "kind": "photo",
       "source": "Ignant",
-      "orig_title": "A Vocabulary of Form: At Home With Sculptor Veronika Janovec",
-      "url": "https://www.ignant.com/2026/04/29/a-vocabulary-of-form-at-home-with-sculptor-veronika-janovec/",
-      "image_url": "https://www.ignant.com/wp-content/uploads/2026/04/ignant-exhibition-veronika-janovec-clemens-poloczek-9-720x1007.jpg",
-      "title": "雕塑家的家：Veronika Janovec 的形体叙事",
+      "orig_title": "Finding Space for Stillness: Atelier ST Designs Mühle’s Flagship Store in Berlin",
+      "url": "https://www.ignant.com/2026/11/15/finding-space-for-stillness-atelier-st-designs-muhles-flagship-store-in-berlin/",
+      "image_url": "./assets/aesthetic/2027-01-02_photo2.webp",
+      "title": "柏林 Mühle 旗舰店：用建筑留白安放静止",
       "style_tags": [
-        "自然光",
-        "静物人像",
-        "暖调极简"
+        "建筑极简",
+        "自然侧光",
+        "静物式空间"
       ],
-      "mood_palette": "暖白与陶土色交织，光线柔和漫射，营造出安静、亲密且带有手作温度的氛围。",
-      "composition_and_light": "构图以中景和特写为主，利用窗光作为主光源，光线经过柔化后均匀洒在人物与雕塑上，形成柔和的明暗过渡。机位平视，前景常以雕塑局部遮挡，制造层次感；留白克制，主体与空间形成对话。",
-      "color_and_rhythm": "色调偏暖，以米白、浅灰、陶土色为主，饱和度适中，色彩之间过渡自然。质感上强调材质的肌理，如陶土的粗糙、织物的柔软，调色保留自然光下的微妙色温变化，整体节奏舒缓，像一组静物诗。",
-      "takeaway": "拍人像或静物时，选一扇侧窗作唯一光源，用白纱柔化，让主体靠近窗边，保留暖调白平衡与材质纹理。"
+      "mood_palette": "暖灰石材与冷白墙面形成低反差基调，光线像被过滤过的午后，安静而有呼吸。",
+      "composition_and_light": "构图以垂直与水平线建立秩序，机位略低、广角轻微上仰，让货架与墙面形成几何网格。主光来自一侧高窗的柔和侧光，在石材表面拉出长而软的明暗过渡，阴影边缘不硬，暗部保留细节，整体反差控制在中间调区间。",
+      "color_and_rhythm": "调色偏向低饱和的暖灰与米白，木色与石材的暖调被统一在同一个色温下，冷白墙面只作轻微冷暖对比。质感靠微反差呈现：石材颗粒与木材纹理清晰但不锐利，画面节奏由重复的货架单元和光影节奏共同推进，镜头运动克制，以缓慢横移为主。",
+      "takeaway": "拍室内商业空间时，关掉顶部直射灯，只留一侧窗光，把暗部提到可见细节，用重复几何单元做节奏。"
     }
   ],
   "videos": [
     {
       "kind": "video",
       "source": "Vimeo Staff Picks",
-      "orig_title": "The Undying Pain Of Existence (2025)",
-      "url": "https://vimeo.com/channels/staffpicks/1234009463",
-      "image_url": "https://i.vimeocdn.com/video/2241117986-d68cf9d93d9b68a2ba10bcefd71c1b09e60f75552d77816d71f0770304c175fd-d_960?region=us",
-      "title": "静止肉身与蚊虫的荒诞对峙",
+      "orig_title": "Phantasmagoric",
+      "url": "https://vimeo.com/channels/staffpicks/1245187922",
+      "image_url": "./assets/aesthetic/2027-01-02_video1.jpg",
+      "title": "模拟失真中的身体律动与视觉回授",
       "style_tags": [
-        "极简主义",
-        "黑色幽默",
-        "雕塑感光影"
+        "模拟故障美学",
+        "实验影像",
+        "动态抽象"
       ],
-      "mood_palette": "冷灰基调中透出肉色暖意，静谧中酝酿荒诞的紧张感。",
-      "composition_and_light": "采用对称式构图，将裸体模特置于画幅中心，背景是精英画室的几何线条与留白。光源来自侧上方柔光箱，形成雕塑般的明暗过渡，高光落在肩胛与锁骨，阴影勾勒肌肉轮廓，明暗反差克制而精准，机位固定如静物摄影，强化了“雕像般静止”的仪式感。",
-      "color_and_rhythm": "调色以低饱和的冷灰与米白为主，肤色保留微妙的暖调，形成冷暖对比。胶片颗粒细腻，微反差控制得当，暗部有层次而不死黑。节奏上以长镜头和极简剪辑制造停滞感，蚊虫出现后通过细微的镜头推近与呼吸声打破平衡，荒诞感在静止中逐渐累积。",
-      "takeaway": "拍人像时用侧上柔光+对称构图制造雕塑感，再以极慢推镜打破静止，制造荒诞张力。"
+      "mood_palette": "高饱和霓虹色块在暗部中游移，呈现迷幻而克制的电子质感。",
+      "composition_and_light": "构图以身体局部为几何母题，通过视频回授制造镜像嵌套与边缘裁切，机位游移于特写与中景之间。光源多为屏幕自发光与硬质侧光，明暗反差强烈，暗部保留噪点层次，高光溢出形成光晕，整体呈现 Low-key 的沉浸式暗场。",
+      "color_and_rhythm": "调色以品红、青绿与深蓝的冷暖对撞为主，饱和度局部推高但受模拟失真压制，避免廉价感。胶片颗粒与扫描线质感叠加，微反差被刻意拉低，画面在清晰与模糊间呼吸。运镜依赖手持与反馈延迟，节奏随身体动作的顿挫形成脉冲式剪辑。",
+      "takeaway": "用手机拍摄屏幕回授叠加实拍，后期保留扫描线与颗粒，制造低成本模拟故障质感。"
     }
   ]
 }
