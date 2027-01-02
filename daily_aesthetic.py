@@ -34,6 +34,7 @@ BASE_DIR = Path(__file__).resolve().parent
 FEEDS_FILE = BASE_DIR / "config" / "aesthetic_feeds.txt"
 HISTORY_FILE = BASE_DIR / "data" / "aesthetic_history.json"
 DOCS_DIR = BASE_DIR / "docs"
+AESTHETIC_ASSETS_DIR = DOCS_DIR / "assets" / "aesthetic"
 BEIJING_TZ = timezone(timedelta(hours=8))
 
 AESTHETIC_SYSTEM_PROMPT = """你是一位拥有深厚电影摄影指导（DP）、广告导演与达芬奇调色师背景的视觉审美策展人。
@@ -384,6 +385,59 @@ def send_feishu_card(webhook_url: str, card_payload: dict[str, Any], secret: str
         raise RuntimeError(f"飞书 Webhook 返回错误：{data}")
 
 
+def _cache_image_locally(image_url: str, date_str: str, slug: str) -> str:
+    """将精选作品图片下载到 docs/assets/aesthetic/，彻底解决国内手机访问海外图床/Vimeo/防盗链裂图问题。"""
+    if not image_url.startswith("http"):
+        return image_url
+    AESTHETIC_ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+    try:
+        resp = requests.get(
+            image_url,
+            timeout=20,
+            headers={
+                "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+                "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+            },
+        )
+        resp.raise_for_status()
+        ctype = (resp.headers.get("Content-Type") or "").lower()
+        if "png" in ctype:
+            ext = ".png"
+        elif "webp" in ctype:
+            ext = ".webp"
+        else:
+            ext = ".jpg"
+        # 控制体积（超过 8MB 的极端原图跳过，避免撑爆仓库）
+        if len(resp.content) < 1024 or len(resp.content) > 8 * 1024 * 1024:
+            return image_url
+        fname = f"{date_str}_{slug}{ext}"
+        out_file = AESTHETIC_ASSETS_DIR / fname
+        out_file.write_bytes(resp.content)
+        return f"./assets/aesthetic/{fname}"
+    except Exception as exc:
+        print(f"⚠️ 本地缓存图片失败（{image_url}）：{exc}", file=sys.stderr)
+        return image_url
+
+
+def _prune_old_cached_images(keep_days: int = 10) -> None:
+    """清理超过 N 天的历史缓存图片，保持 GitHub 仓库轻量。"""
+    if not AESTHETIC_ASSETS_DIR.exists():
+        return
+    cutoff = datetime.now(BEIJING_TZ).date() - timedelta(days=keep_days)
+    for f in AESTHETIC_ASSETS_DIR.iterdir():
+        if not f.is_file():
+            continue
+        m = re.match(r"^(\d{4}-\d{2}-\d{2})_", f.name)
+        if not m:
+            continue
+        try:
+            fdate = datetime.strptime(m.group(1), "%Y-%m-%d").date()
+            if fdate < cutoff:
+                f.unlink()
+        except ValueError:
+            pass
+
+
 def main() -> None:
     if sys.platform == "darwin" and not os.environ.get("SSL_CERT_FILE"):
         if Path("/etc/ssl/cert.pem").exists():
@@ -423,6 +477,14 @@ def main() -> None:
 
     now_bj = datetime.now(BEIJING_TZ)
     date_str = now_bj.strftime("%Y-%m-%d")
+
+    # 把精选大图本地缓存到 docs/assets/aesthetic/，保证国内手机免梯子也能 100% 加载
+    _prune_old_cached_images(keep_days=10)
+    for idx, it in enumerate(photos, start=1):
+        it["image_url"] = _cache_image_locally(it["image_url"], date_str, f"photo{idx}")
+    for idx, it in enumerate(videos, start=1):
+        it["image_url"] = _cache_image_locally(it["image_url"], date_str, f"video{idx}")
+
     out_path = write_aesthetic_gallery(photos, videos, date_str, DOCS_DIR)
     print(f"🎨 已生成暗调审美画廊：{out_path}")
 
