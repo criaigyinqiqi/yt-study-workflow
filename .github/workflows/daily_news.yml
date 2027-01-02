@@ -2,8 +2,8 @@ name: Daily News Briefing
 
 on:
   schedule:
-    # 每天北京时间 07:50（UTC 23:50）自动运行，比 08:00 的 YouTube 选片提前 10 分钟
-    - cron: '50 23 * * *'
+    # 每天北京时间 06:37（UTC 22:37）错峰运行，避开 UTC 00:00 全球排队洪峰
+    - cron: '37 22 * * *'
   workflow_dispatch:
 
 permissions:
