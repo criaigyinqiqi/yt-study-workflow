@@ -2,8 +2,8 @@ name: YouTube Daily Study Digest
 
 on:
   schedule:
-    # 每天北京时间 08:00（UTC 00:00）自动运行
-    - cron: '0 0 * * *'
+    # 每天北京时间 06:47（UTC 22:47）错峰运行，避开 UTC 00:00 全球排队洪峰
+    - cron: '47 22 * * *'
   # 支持在 GitHub Actions 页面随时手动点击测试
   workflow_dispatch:
 
@@ -36,12 +36,13 @@ jobs:
           pip install -r requirements.txt
 
       - name: Prepare optional YouTube cookies
-        if: ${{ secrets.YT_COOKIES_TXT != '' }}
         env:
           YT_COOKIES_TXT: ${{ secrets.YT_COOKIES_TXT }}
         run: |
-          printf '%s' "$YT_COOKIES_TXT" > /tmp/yt_cookies.txt
-          echo "YT_COOKIES_FILE=/tmp/yt_cookies.txt" >> "$GITHUB_ENV"
+          if [ -n "$YT_COOKIES_TXT" ]; then
+            printf '%s' "$YT_COOKIES_TXT" > /tmp/yt_cookies.txt
+            echo "YT_COOKIES_FILE=/tmp/yt_cookies.txt" >> "$GITHUB_ENV"
+          fi
 
       - name: Run daily YouTube digest
         env:
